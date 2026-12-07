@@ -1,0 +1,4901 @@
+[
+  {
+    "module": "IPSG1A",
+    "declaration": "IPSG1A.exists_padding",
+    "historical_axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG1B1",
+    "declaration": "IPSG1B1.slotGrade",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG1B1",
+    "declaration": "IPSG1B1.slotGrade_Vmap",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG1B1",
+    "declaration": "IPSG1B1.slotGrade_apply",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG1B1",
+    "declaration": "IPSG1B1.slotGrade_lift",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG1B1",
+    "declaration": "IPSG1B1.slotGrade_norm",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG1B1",
+    "declaration": "IPSG1B1.slotGrade_order",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG1B1",
+    "declaration": "IPSG1B1.slotGrade_pow_apply",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG1B1",
+    "declaration": "IPSG1B1.slotGrade_shift",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG1B1",
+    "declaration": "IPSG1B1.slotGrade_sing_zero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG1B1",
+    "declaration": "IPSG1B1.slotGrade_yDiag",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG1B1",
+    "declaration": "IPSG1B1.slotGrade_yOp",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG1B2",
+    "declaration": "IPSG1B2.exists_S_graded",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG1B2",
+    "declaration": "IPSG1B2.exists_chain_graded",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG1B2",
+    "declaration": "IPSG1B2.grade_pow_apply",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG1B2",
+    "declaration": "IPSG1B2.lift_sing",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG1C",
+    "declaration": "IPSG1C.lemma2_graded_witnessed",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2A",
+    "declaration": "IPSG2A.GLevel",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2A",
+    "declaration": "IPSG2A.GLink",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2A",
+    "declaration": "IPSG2A.GradeSpec",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2A",
+    "declaration": "IPSG2A.exists_next_graded",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2A",
+    "declaration": "IPSG2A.gBase",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2A",
+    "declaration": "IPSG2A.gLevelSeq",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2A",
+    "declaration": "IPSG2A.gLinkSeq",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2A",
+    "declaration": "IPSG2A.graded_link_inter",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2A",
+    "declaration": "IPSG2A.terminalNorm",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2A",
+    "declaration": "IPSG2A.wLevelSeq",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2A",
+    "declaration": "IPSG2A.wLinkSeq",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2A",
+    "declaration": "IPSG2A.wSlots",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2A",
+    "declaration": "IPSG2A.wTower",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2A",
+    "declaration": "IPSG2A.w_μmin_le_μ",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2A",
+    "declaration": "IPSG2A.witness_dimension_step",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2A",
+    "declaration": "IPSG2A.witness_limit_power_bound",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2A",
+    "declaration": "IPSG2A.witness_schedule_bound",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2A",
+    "declaration": "IPSG2A.witness_terminal_step",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2B",
+    "declaration": "IPSG2B.Z",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2B",
+    "declaration": "IPSG2B.closed_all",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2B",
+    "declaration": "IPSG2B.compression",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2B",
+    "declaration": "IPSG2B.compression_bound",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2B",
+    "declaration": "IPSG2B.compression_exact",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2B",
+    "declaration": "IPSG2B.exists_grade_extension",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2B",
+    "declaration": "IPSG2B.exists_graded_limit",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2B",
+    "declaration": "IPSG2B.grade_extension_norm",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2B",
+    "declaration": "IPSG2B.grade_extension_order",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2B",
+    "declaration": "IPSG2B.grade_extension_pow",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2B",
+    "declaration": "IPSG2B.grade_extension_symmetry",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2B",
+    "declaration": "IPSG2B.grade_up",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2B",
+    "declaration": "IPSG2B.tau_tendsto",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.budget_controls_terminal",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.dimN",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.dim_ge_three",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.dim_positive",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.dim_step",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.dim_zero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.exists_graded_quasinilpotent",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.exists_quantitative_graded",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.first_terminal_bound",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.integer_exponent_growth",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.limit_geometric_bound",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.slots_lower",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.spectral_value_bound",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.spectral_value_zero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.tau_le_terminal",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.terminal_geometric_bound",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.terminal_pos",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.terminal_recurrence",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.terminal_zero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG2C",
+    "declaration": "IPSG2C.witness_spectral_radius_zero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A1",
+    "declaration": "IPSG3A1.cyclic_power_ne",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A1",
+    "declaration": "IPSG3A1.eigen_power",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A1",
+    "declaration": "IPSG3A1.exact_order_of_eigenvector",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A1",
+    "declaration": "IPSG3A1.exists_graded_sectors",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A1",
+    "declaration": "IPSG3A1.finite_sector_witness",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A1",
+    "declaration": "IPSG3A1.first_level_large",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A1",
+    "declaration": "IPSG3A1.sector",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A1",
+    "declaration": "IPSG3A1.sector_closed",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A1",
+    "declaration": "IPSG3A1.sector_power_invariant",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A1",
+    "declaration": "IPSG3A1.sector_step",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A1",
+    "declaration": "IPSG3A1.sector_witness",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A2",
+    "declaration": "IPSG3A2.block_cyclic_independent",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A2",
+    "declaration": "IPSG3A2.exists_orthogonal_infinite_sectors",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A2",
+    "declaration": "IPSG3A2.geom_identity",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A2",
+    "declaration": "IPSG3A2.geom_zero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A2",
+    "declaration": "IPSG3A2.index_le_dim",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A2",
+    "declaration": "IPSG3A2.inv_phase_sum",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A2",
+    "declaration": "IPSG3A2.not_finite_of_families",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A2",
+    "declaration": "IPSG3A2.phase_ne_zero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A2",
+    "declaration": "IPSG3A2.phase_powers_distinct",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A2",
+    "declaration": "IPSG3A2.raw",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A2",
+    "declaration": "IPSG3A2.raw_eigen",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A2",
+    "declaration": "IPSG3A2.raw_sum",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A2",
+    "declaration": "IPSG3A2.sector_decomposition",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A2",
+    "declaration": "IPSG3A2.sector_independent_family",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3A2",
+    "declaration": "IPSG3A2.sector_orthogonal",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B1",
+    "declaration": "IPSG3B1.InvTrivial",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B1",
+    "declaration": "IPSG3B1.exists_transitive_sectors",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B1",
+    "declaration": "IPSG3B1.fourierMap",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B1",
+    "declaration": "IPSG3B1.fourier_apply",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B1",
+    "declaration": "IPSG3B1.fourier_on_eigen",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B1",
+    "declaration": "IPSG3B1.fourier_on_shift",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B1",
+    "declaration": "IPSG3B1.orbitTest",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B1",
+    "declaration": "IPSG3B1.orbitTest_closed",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B1",
+    "declaration": "IPSG3B1.orbitTest_invariant",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B1",
+    "declaration": "IPSG3B1.sector_transitive",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.bridge",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.bridge_dense",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.bridge_injective",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.bridge_intertwines",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.closure_invariant",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.exists_quasiaffine_sectors",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.operator_dense_range",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.operator_injective",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.operator_ne_zero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.pairwise_bridges",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.phase_bridge",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.power_injective",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.power_maps_sector",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.powers_commute_apply",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.restriction",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.restriction_decay",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.restriction_injective",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.restriction_pow",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.restriction_pow_bound",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.restriction_spectral_radius_zero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2A",
+    "declaration": "IPSG3B2A.spectral_radius_zero_of_decay",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2B",
+    "declaration": "IPSG3B2B.exists_invariant_graphs",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2B",
+    "declaration": "IPSG3B2B.graph",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2B",
+    "declaration": "IPSG3B2B.graphMap",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2B",
+    "declaration": "IPSG3B2B.graphMap_apply",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2B",
+    "declaration": "IPSG3B2B.graph_closed",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2B",
+    "declaration": "IPSG3B2B.graph_invariant",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2B",
+    "declaration": "IPSG3B2B.graph_mem",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2B",
+    "declaration": "IPSG3B2B.graph_ne_bot",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2B",
+    "declaration": "IPSG3B2B.graph_ne_top",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2B",
+    "declaration": "IPSG3B2B.graph_parameter_injective",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2B",
+    "declaration": "IPSG3B2B.graph_recover",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2B",
+    "declaration": "IPSG3B2B.graph_two_sectors",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2B",
+    "declaration": "IPSG3B2B.sector_graphs",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2B",
+    "declaration": "IPSG3B2B.sourceProj",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2B",
+    "declaration": "IPSG3B2B.sourceProj_fix",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3B2B",
+    "declaration": "IPSG3B2B.sourceProj_kill",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C1",
+    "declaration": "IPSG3C1.DivisorData",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C1",
+    "declaration": "IPSG3C1.coarseSpec",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C1",
+    "declaration": "IPSG3C1.coarse_order",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C1",
+    "declaration": "IPSG3C1.coarse_primitive",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C1",
+    "declaration": "IPSG3C1.divisor_data",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C1",
+    "declaration": "IPSG3C1.exists_divisor_hierarchy",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C1",
+    "declaration": "IPSG3C1.factor_pos",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C1",
+    "declaration": "IPSG3C1.fine_le_coarse",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C1",
+    "declaration": "IPSG3C1.gcd_data",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C1",
+    "declaration": "IPSG3C1.power_grade",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C1",
+    "declaration": "IPSG3C1.power_norm",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2A",
+    "declaration": "IPSG3C2A.circle_phase_separates",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2A",
+    "declaration": "IPSG3C2A.eigenvalue_ne_zero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2A",
+    "declaration": "IPSG3C2A.joint_weight_tail_orthogonal",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2A",
+    "declaration": "IPSG3C2A.no_circle_common_weight",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2A",
+    "declaration": "IPSG3C2A.no_separating_joint_weight",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2A",
+    "declaration": "IPSG3C2A.orthogonalTo",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2A",
+    "declaration": "IPSG3C2A.orthogonalTo_closed",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2A",
+    "declaration": "IPSG3C2A.tail_orbit_obstruction",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2B",
+    "declaration": "IPSG3C2B.A1",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2B",
+    "declaration": "IPSG3C2B.ambient_nonzero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2B",
+    "declaration": "IPSG3C2B.exists_common_weight",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2B",
+    "declaration": "IPSG3C2B.exists_nonzero_coeff",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2B",
+    "declaration": "IPSG3C2B.fourier_translate",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2B",
+    "declaration": "IPSG3C2B.no_strong_circle_grading",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2B",
+    "declaration": "IPSG3C2B.no_strong_circle_grading_of_nonzero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2B",
+    "declaration": "IPSG3C2B.orbitCoeff",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2B",
+    "declaration": "IPSG3C2B.orbitCoeff_weight",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2B",
+    "declaration": "IPSG3C2B.orbitIntegrand",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2B",
+    "declaration": "IPSG3C2B.orbitIntegrand_integrable",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG3C2B",
+    "declaration": "IPSG3C2B.scalar_fourier_zero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ1",
+    "declaration": "IPSQ1.ell_X_pow",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ1",
+    "declaration": "IPSQ1.exponent_bound",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ1",
+    "declaration": "IPSQ1.limit_power_bound",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ1",
+    "declaration": "IPSQ1.schedule_bound",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ2",
+    "declaration": "IPSQ2.Lconst_power_lower",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ2",
+    "declaration": "IPSQ2.annihilator_coeff_zero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ2",
+    "declaration": "IPSQ2.block_power_ne_zero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ2",
+    "declaration": "IPSQ2.coeffBound_power_lower",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ2",
+    "declaration": "IPSQ2.terminal_budget",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ3A",
+    "declaration": "IPSQ3A.enlarged_terminal_norm_bound",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ3A",
+    "declaration": "IPSQ3A.lift_shift_commute",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ3A",
+    "declaration": "IPSQ3A.lift_terminal_diag_zero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ3A",
+    "declaration": "IPSQ3A.pure_shift_power",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ3A",
+    "declaration": "IPSQ3A.slot_terminal_identity",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ3A",
+    "declaration": "IPSQ3A.slot_terminal_norm_bound",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ3A",
+    "declaration": "IPSQ3A.terminal_factor",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ3A",
+    "declaration": "IPSQ3A.terminal_transfer",
+    "historical_axioms": [
+      "propext"
+    ],
+    "fresh_axioms": [
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ3B",
+    "declaration": "IPSQ3B.exists_S_witnessed",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ3B",
+    "declaration": "IPSQ3B.exists_chain_witnessed",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ3B",
+    "declaration": "IPSQ3B.lift_sing",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ3B",
+    "declaration": "IPSQ3B.terminal_layer_transfer",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ4A",
+    "declaration": "IPSQ4A.lemma2_witnessed",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ4B",
+    "declaration": "IPSQ4B.exists_next_witnessed",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ4B",
+    "declaration": "IPSQ4B.exists_witness_tower",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ4B",
+    "declaration": "IPSQ4B.wTower",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ4B",
+    "declaration": "IPSQ4B.witness_dimension_step",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ4B",
+    "declaration": "IPSQ4B.witness_limit_power_bound",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ4B",
+    "declaration": "IPSQ4B.witness_schedule_bound",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ4B",
+    "declaration": "IPSQ4B.witness_terminal_step",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ5",
+    "declaration": "IPSQ5.budget_controls_terminal",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ5",
+    "declaration": "IPSQ5.dim_ge_three",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ5",
+    "declaration": "IPSQ5.dim_positive",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ5",
+    "declaration": "IPSQ5.dim_step",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ5",
+    "declaration": "IPSQ5.dim_zero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ5",
+    "declaration": "IPSQ5.first_terminal_bound",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ5",
+    "declaration": "IPSQ5.integer_exponent_growth",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ5",
+    "declaration": "IPSQ5.limit_geometric_bound",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ5",
+    "declaration": "IPSQ5.slots_lower",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ5",
+    "declaration": "IPSQ5.spectral_value_bound",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ5",
+    "declaration": "IPSQ5.spectral_value_zero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ5",
+    "declaration": "IPSQ5.tau_le_terminal",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ5",
+    "declaration": "IPSQ5.terminal_geometric_bound",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ5",
+    "declaration": "IPSQ5.terminal_pos",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ5",
+    "declaration": "IPSQ5.terminal_recurrence",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ5",
+    "declaration": "IPSQ5.terminal_zero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ5",
+    "declaration": "IPSQ5.witness_spectral_radius_zero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ6",
+    "declaration": "IPSQ6.exists_quantitative_quasinilpotent",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSQ6",
+    "declaration": "IPSQ6.exists_quasinilpotent_no_invariant_subspace",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.Op",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.commutant_dense_range",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.commutant_idempotent",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.commutant_injective",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.commutant_no_left_zero_divisor",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.commute_apply",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.generated",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.generated_baseline",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.generated_closed",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.generated_commutative",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.generated_commutes_generator",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.generated_commutes_with",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.generated_complete",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.generated_mem",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.generated_minimal",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.generated_no_zero_divisors",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.generated_nonzero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.generated_pow_mem",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.generated_quasiaffinity",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1A",
+    "declaration": "IPSR1A.generated_transitive",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1B1",
+    "declaration": "IPSR1B1.radius_eq_of_pow_norm_eq",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1B1",
+    "declaration": "IPSR1B1.radius_zero_mem_jacobson",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1B1",
+    "declaration": "IPSR1B1.radius_zero_mul_of_commute",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1B1",
+    "declaration": "IPSR1B1.small_power",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1B2",
+    "declaration": "IPSR1B2.generated_le_radicalImage",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1B2",
+    "declaration": "IPSR1B2.generated_no_idempotent",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1B2",
+    "declaration": "IPSR1B2.generator_mem_radicalImage",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1B2",
+    "declaration": "IPSR1B2.jacobson_closed",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1B2",
+    "declaration": "IPSR1B2.one_not_mem_generated",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1B2",
+    "declaration": "IPSR1B2.one_not_mem_radicalImage",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1B2",
+    "declaration": "IPSR1B2.radicalImage",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1B2",
+    "declaration": "IPSR1B2.radicalImage_closed",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1B2",
+    "declaration": "IPSR1B2.radicalImage_eq_generated",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1B2",
+    "declaration": "IPSR1B2.scalarPlus",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1B2",
+    "declaration": "IPSR1B2.scalarPlus_closed",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR1B2",
+    "declaration": "IPSR1B2.unital_decomposition",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2A",
+    "declaration": "IPSR2A.fixed",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2A",
+    "declaration": "IPSR2A.fixed_closed",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2A",
+    "declaration": "IPSR2A.fixed_le_radicalImage",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2A",
+    "declaration": "IPSR2A.fixed_mem_iff",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2A",
+    "declaration": "IPSR2A.fixed_nonzero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2A",
+    "declaration": "IPSR2A.fixed_power_mem",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2A",
+    "declaration": "IPSR2A.fixed_sector_faithful",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2A",
+    "declaration": "IPSR2A.fixed_sector_preserving",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2A",
+    "declaration": "IPSR2A.fixed_sector_transitive",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2A",
+    "declaration": "IPSR2A.generator_not_fixed",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2A",
+    "declaration": "IPSR2A.power_algebra_le_fixed",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B1",
+    "declaration": "IPSR2B1.conjugate",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B1",
+    "declaration": "IPSR2B1.conjugate_generator",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B1",
+    "declaration": "IPSR2B1.conjugate_mem_generated",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B1",
+    "declaration": "IPSR2B1.conjugate_mul",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B1",
+    "declaration": "IPSR2B1.grade_zero_eq_fixed",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B1",
+    "declaration": "IPSR2B1.homogeneous",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B1",
+    "declaration": "IPSR2B1.homogeneous_closed",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B1",
+    "declaration": "IPSR2B1.homogeneous_inter_zero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B1",
+    "declaration": "IPSR2B1.homogeneous_mem",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B1",
+    "declaration": "IPSR2B1.homogeneous_mul",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B1",
+    "declaration": "IPSR2B1.homogeneous_mul_mod",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B1",
+    "declaration": "IPSR2B1.homogeneous_nonzero",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B1",
+    "declaration": "IPSR2B1.phase_mod",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B1",
+    "declaration": "IPSR2B1.positive_power_homogeneous",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2A",
+    "declaration": "IPSR2B2A.alpha",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2A",
+    "declaration": "IPSR2B2A.alpha_periodic",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2A",
+    "declaration": "IPSR2B2A.alpha_pow",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2A",
+    "declaration": "IPSR2B2A.alpha_pow_eigen",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2A",
+    "declaration": "IPSR2B2A.alpha_pow_mem",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2A",
+    "declaration": "IPSR2B2A.homogeneous_decomposition",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2A",
+    "declaration": "IPSR2B2A.homogeneous_eigen",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2A",
+    "declaration": "IPSR2B2A.projection",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2A",
+    "declaration": "IPSR2B2A.projectionLinear",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2A",
+    "declaration": "IPSR2B2A.projectionLinear_apply",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2A",
+    "declaration": "IPSR2B2A.projection_eigen",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2A",
+    "declaration": "IPSR2B2A.projection_mem",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2A",
+    "declaration": "IPSR2B2A.projection_on_eigen",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2A",
+    "declaration": "IPSR2B2A.projection_recovers_component",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2A",
+    "declaration": "IPSR2B2A.projection_sum",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2A",
+    "declaration": "IPSR2B2A.raw",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2A",
+    "declaration": "IPSR2B2A.raw_eigen",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2A",
+    "declaration": "IPSR2B2A.raw_sum",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2B",
+    "declaration": "IPSR2B2B.fixed_eq_generated_power",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2B",
+    "declaration": "IPSR2B2B.generated_eq_powerClosure",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2B",
+    "declaration": "IPSR2B2B.gradeSpan",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2B",
+    "declaration": "IPSR2B2B.gradeSpanClosure_le_homogeneous",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2B",
+    "declaration": "IPSR2B2B.gradeZeroClosure_le_powerAlgebra",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2B",
+    "declaration": "IPSR2B2B.homogeneous_eq_gradeSpanClosure",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2B",
+    "declaration": "IPSR2B2B.leftMul",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2B",
+    "declaration": "IPSR2B2B.powerAlgebra",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2B",
+    "declaration": "IPSR2B2B.powerSpan",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2B",
+    "declaration": "IPSR2B2B.powerSpan_mul",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2B",
+    "declaration": "IPSR2B2B.projection_continuous",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2B",
+    "declaration": "IPSR2B2B.projection_mem_gradeSpanClosure",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2B",
+    "declaration": "IPSR2B2B.projection_power",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2B2B",
+    "declaration": "IPSR2B2B.rightMul",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2C1",
+    "declaration": "IPSR2C1.Combined",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2C1",
+    "declaration": "IPSR2C1.exists_combined",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2C1",
+    "declaration": "IPSR2C1.finite_inverse",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2C2",
+    "declaration": "IPSR2C2.alpha_pow_contract",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2C2",
+    "declaration": "IPSR2C2.decomposition_norm_bounds",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2C2",
+    "declaration": "IPSR2C2.exists_combined_every_order",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2C2",
+    "declaration": "IPSR2C2.exists_primitive_spec",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2C2",
+    "declaration": "IPSR2C2.inverse_isometric",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2C2",
+    "declaration": "IPSR2C2.power_isometric",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2C2",
+    "declaration": "IPSR2C2.projectionCLM",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2C2",
+    "declaration": "IPSR2C2.projection_contract",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2C2",
+    "declaration": "IPSR2C2.projection_norm_one",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSR2C2",
+    "declaration": "IPSR2C2.projection_sharp_generated",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  },
+  {
+    "module": "IPSG1A",
+    "declaration": "IspMinimal.exists_multipliers_graded",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fresh_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "match": true
+  }
+]

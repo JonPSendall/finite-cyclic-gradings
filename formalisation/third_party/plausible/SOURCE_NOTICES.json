@@ -1,0 +1,50 @@
+{
+  "Plausible.lean": [
+    "/-\nCopyright (c) 2024 Lean FRO, LLC. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Henrik Böving\n-/"
+  ],
+  "Plausible/Arbitrary.lean": [
+    "/-\nCopyright (c) 2025 AWS. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: AWS\n-/"
+  ],
+  "Plausible/ArbitraryFueled.lean": [
+    "/-\nCopyright (c) 2025 AWS. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: AWS\n-/"
+  ],
+  "Plausible/Attr.lean": [
+    "/-\nCopyright (c) 2020 Simon Hudon. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Simon Hudon, Kim Morrison\n-/"
+  ],
+  "Plausible/DeriveArbitrary.lean": [
+    "/-\nCopyright (c) 2025 Ernest Ng. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Ernest Ng\n-/"
+  ],
+  "Plausible/DeriveShrinkable.lean": [
+    "/-\nCopyright (c) 2025 AWS. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: AWS\n-/"
+  ],
+  "Plausible/Functions.lean": [
+    "/-\nCopyright (c) 2020 Simon Hudon. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Simon Hudon\n-/"
+  ],
+  "Plausible/Gen.lean": [
+    "/-\nCopyright (c) 2021 Henrik Böving. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Henrik Böving, Simon Hudon\n-/"
+  ],
+  "Plausible/Random.lean": [
+    "/-\nCopyright (c) 2022 Henrik Böving. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Henrik Böving\n-/"
+  ],
+  "Plausible/Sampleable.lean": [
+    "/-\nCopyright (c) 2022 Henrik Böving. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Henrik Böving, Simon Hudon\n-/"
+  ],
+  "Plausible/Shrinkable.lean": [
+    "/-\nCopyright (c) 2022 Henrik Böving. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Henrik Böving, Simon Hudon\n-/"
+  ],
+  "Plausible/Tactic.lean": [
+    "/-\nCopyright (c) 2020 Simon Hudon. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Simon Hudon, Kim Morrison\n-/"
+  ],
+  "Plausible/Testable.lean": [
+    "/-\nCopyright (c) 2022 Henrik Böving. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Henrik Böving, Simon Hudon\n-/"
+  ],
+  "PlausibleTest.lean": [
+    "/-\nCopyright (c) 2024 Lean FRO, LLC. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Henrik Böving\n-/"
+  ],
+  "PlausibleTest/Tactic.lean": [
+    "/-\nCopyright (c) 2024 Lean FRO, LLC. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Henrik Böving\n-/"
+  ],
+  "PlausibleTest/Testable.lean": [
+    "/-\nCopyright (c) 2024 Lean FRO, LLC. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Henrik Böving\n-/"
+  ]
+}

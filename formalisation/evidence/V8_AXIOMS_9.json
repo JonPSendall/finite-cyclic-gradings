@@ -1,0 +1,47 @@
+{
+  "IPSV8Algebra.continuum_invariant_family": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IPSV8Algebra.fixed_not_ideal_witness": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IPSV8Collective.collective_norm_bound_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IPSV8Collective.orthogonal_sum_norm_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IPSV8Collective.sectorRestriction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IPSV8Collective.sectorRestriction_contract": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IPSV8Square.exists_square_reducing_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IPSV8Square.squareSpec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IPSV8Square.squareSpec_primitive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

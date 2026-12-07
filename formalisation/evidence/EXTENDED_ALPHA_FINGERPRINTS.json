@@ -1,0 +1,2021 @@
+{
+  "records": 8141035,
+  "targets": {
+    "IPSG1A.exists_padding": {
+      "kind": "thm",
+      "name_index": 8591,
+      "statement_sha256": "29d948e15a2434dbd2e41e93ce97af27246d50c871aeb8df211863d7bfc9e6c9",
+      "type_index": 76107
+    },
+    "IPSG1B1.slotGrade": {
+      "kind": "def",
+      "name_index": 101745,
+      "statement_sha256": "b6f9544102d49a74aff1aa48e7dd661b3c091c856309fc89828d14517c815407",
+      "type_index": 1375516
+    },
+    "IPSG1B1.slotGrade_Vmap": {
+      "kind": "thm",
+      "name_index": 102250,
+      "statement_sha256": "a5eddcbb09df19901164ceee7558504229ade77b0d28b5996dc687bba193f46c",
+      "type_index": 1382146
+    },
+    "IPSG1B1.slotGrade_apply": {
+      "kind": "thm",
+      "name_index": 102145,
+      "statement_sha256": "a84163b57965d701c63fad47375288dd4cd597c181edc2b39c7433f55d68e151",
+      "type_index": 1379664
+    },
+    "IPSG1B1.slotGrade_lift": {
+      "kind": "thm",
+      "name_index": 102270,
+      "statement_sha256": "38d2052059458f82d6fb6c5819fcf19efc5cf4d345124171e4f721cc95dece16",
+      "type_index": 1383691
+    },
+    "IPSG1B1.slotGrade_norm": {
+      "kind": "thm",
+      "name_index": 102468,
+      "statement_sha256": "3463634e9dafd80c387e9d1ac30bfeea2719e64ee6423e8e731e8cbfe3cd4310",
+      "type_index": 1389304
+    },
+    "IPSG1B1.slotGrade_order": {
+      "kind": "thm",
+      "name_index": 102965,
+      "statement_sha256": "79e619b2f21bc4795a7a1df84818d5cc0e9a19e6aa9b9feafcd018f8aaaf8ca0",
+      "type_index": 1398678
+    },
+    "IPSG1B1.slotGrade_pow_apply": {
+      "kind": "thm",
+      "name_index": 102959,
+      "statement_sha256": "e5a0f39a0fa113ed0ffbe51d66b890b6f214debb66dff9210d61dbad691725a1",
+      "type_index": 1397941
+    },
+    "IPSG1B1.slotGrade_shift": {
+      "kind": "thm",
+      "name_index": 102988,
+      "statement_sha256": "0ea7d1e9be681d0e8b336632d57a79d86d87c11f04e7af8b081b90fa3e432c21",
+      "type_index": 1399281
+    },
+    "IPSG1B1.slotGrade_sing_zero": {
+      "kind": "thm",
+      "name_index": 102994,
+      "statement_sha256": "9a10236619ac755d9f0e1ba487575ca20a476af956c329ad5709dc056d018aa5",
+      "type_index": 1399933
+    },
+    "IPSG1B1.slotGrade_yDiag": {
+      "kind": "thm",
+      "name_index": 103015,
+      "statement_sha256": "15261674003e907b02368f6557b4cec5bd3c90209d5ac39f80962f905912dec8",
+      "type_index": 1400359
+    },
+    "IPSG1B1.slotGrade_yOp": {
+      "kind": "thm",
+      "name_index": 103031,
+      "statement_sha256": "6630c2442945c5f76211e7bdb6e08ee48a6a577ac01eb2a094e11b1860a2304e",
+      "type_index": 1401682
+    },
+    "IPSG1B2.exists_S_graded": {
+      "kind": "thm",
+      "name_index": 153730,
+      "statement_sha256": "e2fe51fedfc4696093795230992b94b09919f9852fcabd04c6fac419d7318713",
+      "type_index": 2667281
+    },
+    "IPSG1B2.exists_chain_graded": {
+      "kind": "thm",
+      "name_index": 137982,
+      "statement_sha256": "b1f1ba1354c8e81f1a7a42b463e83dce83f164029c23af7c5d79a2c51810e1e6",
+      "type_index": 2273162
+    },
+    "IPSG1B2.grade_pow_apply": {
+      "kind": "thm",
+      "name_index": 153215,
+      "statement_sha256": "499ed45cc3d94123e093bcc9ae8922574ff50d98007730e53c340cca15053c00",
+      "type_index": 2261374
+    },
+    "IPSG1B2.lift_sing": {
+      "kind": "thm",
+      "name_index": 165645,
+      "statement_sha256": "01c808a35083b724f2d4eb5beaaa649a0a7d83043a5416e1e4ee73899ecc8256",
+      "type_index": 2637062
+    },
+    "IPSG1C.lemma2_graded_witnessed": {
+      "kind": "thm",
+      "name_index": 346444,
+      "statement_sha256": "450e311d2dac9b6a71da8548ed6d42c11af0aa62653aba7b6818131f81384cac",
+      "type_index": 6720379
+    },
+    "IPSG2A.GLevel": {
+      "kind": "types",
+      "name_index": 349293,
+      "statement_sha256": "dbbb21fe6dfa2a40dc94f0174adbf55335498786c84b1543014aec1d14d68a3d",
+      "type_index": 6765670
+    },
+    "IPSG2A.GLink": {
+      "kind": "types",
+      "name_index": 349332,
+      "statement_sha256": "56de6659fdd394dd1756fb0e9f7c83b988d385c09658dcc925b72853dc6d4e59",
+      "type_index": 6768850
+    },
+    "IPSG2A.GradeSpec": {
+      "kind": "types",
+      "name_index": 349267,
+      "statement_sha256": "5d0d90c4eb4803807484e53ece4956d82ee8c45b5e81033e1a8e987c364531ea",
+      "type_index": 0
+    },
+    "IPSG2A.exists_next_graded": {
+      "kind": "thm",
+      "name_index": 349445,
+      "statement_sha256": "e620a7c32507c28989329ebb7aaa13c4ecff9369f5572f6fd7fe1543b31a5d54",
+      "type_index": 6777892
+    },
+    "IPSG2A.gBase": {
+      "kind": "def",
+      "name_index": 350231,
+      "statement_sha256": "034beb2c9e35fe33ec6981f86c5d7be330f1d431ae4eedd229724b0f897ac57f",
+      "type_index": 6851661
+    },
+    "IPSG2A.gLevelSeq": {
+      "kind": "def",
+      "name_index": 350245,
+      "statement_sha256": "d704ac76454bc2b0794cee9349ef996b8227d2fbdf7ccd34a74ab48160f4da65",
+      "type_index": 6851735
+    },
+    "IPSG2A.gLinkSeq": {
+      "kind": "def",
+      "name_index": 350261,
+      "statement_sha256": "ba1c41879a9b1a4dcbed699384de70d24da5df1c1b92c23feddbd3935b7b5f8e",
+      "type_index": 6851770
+    },
+    "IPSG2A.graded_link_inter": {
+      "kind": "thm",
+      "name_index": 350324,
+      "statement_sha256": "09f6d1d2375e60d66c76a26472f74add9e12bdd0b4d3164f89a4d22e9f6c45ab",
+      "type_index": 6857163
+    },
+    "IPSG2A.terminalNorm": {
+      "kind": "def",
+      "name_index": 350325,
+      "statement_sha256": "5e12a045a8354f215db9f3bb06fdc2dc737c4faa939865746d33d9dc459ff5ea",
+      "type_index": 6857176
+    },
+    "IPSG2A.wLevelSeq": {
+      "kind": "def",
+      "name_index": 350268,
+      "statement_sha256": "acb48ce35a325411be883bb9a581e87e7990a40aa53c0cd9051c7c0425628cdf",
+      "type_index": 6853774
+    },
+    "IPSG2A.wLinkSeq": {
+      "kind": "def",
+      "name_index": 350272,
+      "statement_sha256": "b28658b983222beee661ac059eebe072ebd572f0ca9891b06a7db3c24b1f3168",
+      "type_index": 6853821
+    },
+    "IPSG2A.wSlots": {
+      "kind": "def",
+      "name_index": 350327,
+      "statement_sha256": "b07181990fd9cd580633c0385109076b78ddaaaac713cc51c219aac684bed59b",
+      "type_index": 6857214
+    },
+    "IPSG2A.wTower": {
+      "kind": "def",
+      "name_index": 350269,
+      "statement_sha256": "376fd64ec42dac22d43db32db61b3f434021aa780d256cd47e213fe9ccec5420",
+      "type_index": 6856834
+    },
+    "IPSG2A.w_\u03bcmin_le_\u03bc": {
+      "kind": "thm",
+      "name_index": 350287,
+      "statement_sha256": "191d9d57ea2cfee71f0462978ef76adc525947d48162e8b1a003801acf9455c5",
+      "type_index": 6853970
+    },
+    "IPSG2A.witness_dimension_step": {
+      "kind": "thm",
+      "name_index": 350330,
+      "statement_sha256": "7f3a70c730fbdc80eecc46b3de91ef949fde8e31937521a06288e3b13bb66f12",
+      "type_index": 6857270
+    },
+    "IPSG2A.witness_limit_power_bound": {
+      "kind": "thm",
+      "name_index": 351472,
+      "statement_sha256": "27ac282371822e2ac866ed68ed46de599e1ca6935901db8593c198ac9109edb2",
+      "type_index": 6893664
+    },
+    "IPSG2A.witness_schedule_bound": {
+      "kind": "thm",
+      "name_index": 351477,
+      "statement_sha256": "b05909c1c883bb88dd8a4306459185d82abf85a36b2bef6a7fda9e109267cb11",
+      "type_index": 6894684
+    },
+    "IPSG2A.witness_terminal_step": {
+      "kind": "thm",
+      "name_index": 351479,
+      "statement_sha256": "1d7bf309347a43c5cb465a7f117cbf2ee7420b97ffcdd21b41fafa3485cd6ef9",
+      "type_index": 6894769
+    },
+    "IPSG2B.Z": {
+      "kind": "def",
+      "name_index": 351481,
+      "statement_sha256": "f74f38480eed46bea116845ae5a94ad960ee5537fb1f8ce812cd95b79160a84c",
+      "type_index": 6894796
+    },
+    "IPSG2B.closed_all": {
+      "kind": "thm",
+      "name_index": 351493,
+      "statement_sha256": "e06b092cde384674d726e4374d3ecfcfffe6aa1ed2422d42042de0cd3d6f92df",
+      "type_index": 6895390
+    },
+    "IPSG2B.compression": {
+      "kind": "def",
+      "name_index": 351494,
+      "statement_sha256": "24394a1e6771c6742b4e174b2fe4e1e32b2baa8e1b17b975204d8b8b8a8e6749",
+      "type_index": 6901055
+    },
+    "IPSG2B.compression_bound": {
+      "kind": "thm",
+      "name_index": 351809,
+      "statement_sha256": "3447305f56f65caf53d32784080c59e37d96c1144b38b11f271342aca5a29792",
+      "type_index": 6901894
+    },
+    "IPSG2B.compression_exact": {
+      "kind": "thm",
+      "name_index": 351860,
+      "statement_sha256": "32b8af1d5688cbeac5351e343282e4e6593dba14f3e4af9876a60f47648d2e60",
+      "type_index": 6904517
+    },
+    "IPSG2B.exists_grade_extension": {
+      "kind": "thm",
+      "name_index": 351866,
+      "statement_sha256": "3b0a153fa3062111ba85c3bb11e4f0313479d5871443ee18583e3ff02bb5d26e",
+      "type_index": 6905392
+    },
+    "IPSG2B.exists_graded_limit": {
+      "kind": "thm",
+      "name_index": 351994,
+      "statement_sha256": "32ba9b48ae30ca15bb05652fc0231c899568adebc80038a13ec27069ac2d0056",
+      "type_index": 6939884
+    },
+    "IPSG2B.grade_extension_norm": {
+      "kind": "thm",
+      "name_index": 351948,
+      "statement_sha256": "9e597081a5d16476c981a3951dc54f94a3e731b3fddf17ed229453bd5aa64cbd",
+      "type_index": 6934718
+    },
+    "IPSG2B.grade_extension_order": {
+      "kind": "thm",
+      "name_index": 351950,
+      "statement_sha256": "89fd2703f977ad5aed300846431f4f3bf5d86ce58f3596aaf221f4633702dc28",
+      "type_index": 6935588
+    },
+    "IPSG2B.grade_extension_pow": {
+      "kind": "thm",
+      "name_index": 351949,
+      "statement_sha256": "027c6414a70c7838749e3b4a337a33f5c2d982d137a3295950864279923f0f42",
+      "type_index": 6935124
+    },
+    "IPSG2B.grade_extension_symmetry": {
+      "kind": "thm",
+      "name_index": 351982,
+      "statement_sha256": "61b02f426767db75dc3de655d7ea281f018f7c503daeb576eb63e31df446f70a",
+      "type_index": 6937298
+    },
+    "IPSG2B.grade_up": {
+      "kind": "thm",
+      "name_index": 351859,
+      "statement_sha256": "6c39b0cfadae254d6a44dcc2a03abc7c52c2e544867e31f903864ae0db98b017",
+      "type_index": 6903769
+    },
+    "IPSG2B.tau_tendsto": {
+      "kind": "thm",
+      "name_index": 351990,
+      "statement_sha256": "273c3d1a1463157a630e088a5eaa9d519070191601874177a4f9868a1ef4fbab",
+      "type_index": 6937200
+    },
+    "IPSG2C.budget_controls_terminal": {
+      "kind": "thm",
+      "name_index": 352007,
+      "statement_sha256": "961e0101cc9a76b8521b72ca37d0f0066e333067d7672f318b6df3cedcbb5216",
+      "type_index": 6945915
+    },
+    "IPSG2C.dimN": {
+      "kind": "def",
+      "name_index": 352006,
+      "statement_sha256": "9d3061d570d417c4391b434ed88d0c46d6a70c00cea7c145abf687c777f80d76",
+      "type_index": 6857214
+    },
+    "IPSG2C.dim_ge_three": {
+      "kind": "thm",
+      "name_index": 352011,
+      "statement_sha256": "59fabb9bc11e7b3a70546add30595dc19d7e8b6b98a0cb76276090381c01d94b",
+      "type_index": 6940740
+    },
+    "IPSG2C.dim_positive": {
+      "kind": "thm",
+      "name_index": 352009,
+      "statement_sha256": "e4b8fd58f17a8a829d1beda90f5da6b042aea16c5d22b98b8a3f6bd3d6c7ccd6",
+      "type_index": 6940391
+    },
+    "IPSG2C.dim_step": {
+      "kind": "thm",
+      "name_index": 352018,
+      "statement_sha256": "ec9039f004a78dcefd56979559a40b499722defc7a26c941f866c3d05172f6e2",
+      "type_index": 6940732
+    },
+    "IPSG2C.dim_zero": {
+      "kind": "thm",
+      "name_index": 352121,
+      "statement_sha256": "068fa567c63ccf7686bc8d55e9dbdb99d2155767b677dcc5d3c193f28a08c44b",
+      "type_index": 6948801
+    },
+    "IPSG2C.exists_graded_quasinilpotent": {
+      "kind": "thm",
+      "name_index": 355256,
+      "statement_sha256": "245622ee0a9a4b4c819f5fcf12db04f88c87e4a36e703a28a97e75e22f0658d9",
+      "type_index": 7077258
+    },
+    "IPSG2C.exists_quantitative_graded": {
+      "kind": "thm",
+      "name_index": 355243,
+      "statement_sha256": "faca558c042dfb8df57dd4c3d73556778229dfd7cc68d5691a27eee1b3c0e12a",
+      "type_index": 7076687
+    },
+    "IPSG2C.first_terminal_bound": {
+      "kind": "thm",
+      "name_index": 353139,
+      "statement_sha256": "d13fe1846c803ab2a8a46374c5749308c7791da56fd9d4b73e9aeabbade812c6",
+      "type_index": 7003340
+    },
+    "IPSG2C.integer_exponent_growth": {
+      "kind": "thm",
+      "name_index": 354696,
+      "statement_sha256": "75bb95ebc643cd2e59e8574e2593b73b032e82f6ec77e650670c85d5df02ee0e",
+      "type_index": 7005671
+    },
+    "IPSG2C.limit_geometric_bound": {
+      "kind": "thm",
+      "name_index": 354712,
+      "statement_sha256": "9c9321b20fa55f28622f266706b042efa2cd822c85688844a17e4046e7eff0f2",
+      "type_index": 7008148
+    },
+    "IPSG2C.slots_lower": {
+      "kind": "thm",
+      "name_index": 352010,
+      "statement_sha256": "cb45368edc521dd5786f510a4c5e8f5ed3c7049f4351f3ebdf99b08e3c5e4d5c",
+      "type_index": 6940401
+    },
+    "IPSG2C.spectral_value_bound": {
+      "kind": "thm",
+      "name_index": 354713,
+      "statement_sha256": "bca6a77a566486ebd3d52737c3403957871a3b0dac0e9d9f9fe79d55e0e47f44",
+      "type_index": 7008347
+    },
+    "IPSG2C.spectral_value_zero": {
+      "kind": "thm",
+      "name_index": 354715,
+      "statement_sha256": "28cf9b7887debacfb9b11f8784b09ab2b6a1a8e53e139060714aa5dd736315a2",
+      "type_index": 7008781
+    },
+    "IPSG2C.tau_le_terminal": {
+      "kind": "thm",
+      "name_index": 354710,
+      "statement_sha256": "3532a4304bdb29f68aa729540e9bc3940ee56b3de684e7d338dc6efb039a9331",
+      "type_index": 7006996
+    },
+    "IPSG2C.terminal_geometric_bound": {
+      "kind": "thm",
+      "name_index": 354690,
+      "statement_sha256": "48d6fc1341c4c4fa6147950cd25a689fd08c1ceff3206d893df72e792396a4cb",
+      "type_index": 7007956
+    },
+    "IPSG2C.terminal_pos": {
+      "kind": "thm",
+      "name_index": 352102,
+      "statement_sha256": "93d32cccbc1a105ce6dd93f0ae14b011c56a72e72cc6242b2b9436aaf1a0096a",
+      "type_index": 6945122
+    },
+    "IPSG2C.terminal_recurrence": {
+      "kind": "thm",
+      "name_index": 354711,
+      "statement_sha256": "21442154129934b08fc4754391574afe7622182f1d187fcc6508e51e3501aedf",
+      "type_index": 7007758
+    },
+    "IPSG2C.terminal_zero": {
+      "kind": "thm",
+      "name_index": 354689,
+      "statement_sha256": "e6e4a39bd37f6837d875f70a37ab40be25901069cff3b208891d8588c9a64a9c",
+      "type_index": 7003247
+    },
+    "IPSG2C.witness_spectral_radius_zero": {
+      "kind": "thm",
+      "name_index": 354724,
+      "statement_sha256": "f5480675769e13fe6c4f8153c885fffb939127cabf1f921048cc3c88eef4cab4",
+      "type_index": 7008919
+    },
+    "IPSG3A1.cyclic_power_ne": {
+      "kind": "thm",
+      "name_index": 355279,
+      "statement_sha256": "882391a6cf02c82ad710d583453d5a70dc85d73cef5d74f40a1a0e50a2128edc",
+      "type_index": 7078016
+    },
+    "IPSG3A1.eigen_power": {
+      "kind": "thm",
+      "name_index": 355287,
+      "statement_sha256": "95297a15ffb7de9a31df4221a8176b0d4f0753e0a47e1f3af6c3ba58eb4633c0",
+      "type_index": 7078580
+    },
+    "IPSG3A1.exact_order_of_eigenvector": {
+      "kind": "thm",
+      "name_index": 355288,
+      "statement_sha256": "bfda7d48273bb713c38bcd0efa1956fc425692f2f5bb23ff2fdda0c294a059a5",
+      "type_index": 7078864
+    },
+    "IPSG3A1.exists_graded_sectors": {
+      "kind": "thm",
+      "name_index": 355309,
+      "statement_sha256": "4c72c28a8cd06649558d21b16419f9e939fc79683188dcb50e83fae66850232a",
+      "type_index": 7081429
+    },
+    "IPSG3A1.finite_sector_witness": {
+      "kind": "thm",
+      "name_index": 355296,
+      "statement_sha256": "5e176d062c032137311279ffd3bc78c3d261137fd44d5b16fce3cb2132f3e2d0",
+      "type_index": 7079756
+    },
+    "IPSG3A1.first_level_large": {
+      "kind": "thm",
+      "name_index": 355297,
+      "statement_sha256": "cfecc6b5a19e7de186399665fd9e7019844154e3308f55a551c0d976a0df8f30",
+      "type_index": 7080595
+    },
+    "IPSG3A1.sector": {
+      "kind": "def",
+      "name_index": 355289,
+      "statement_sha256": "555e9ab3d6b544d4bad786066ac859218726cf7fed1e3ca3d089c9d44b99cb70",
+      "type_index": 7079653
+    },
+    "IPSG3A1.sector_closed": {
+      "kind": "thm",
+      "name_index": 355321,
+      "statement_sha256": "e72b951ef2359640172be88879318f5bdbcf132495af0c07c1d123ca54146cb3",
+      "type_index": 7082397
+    },
+    "IPSG3A1.sector_power_invariant": {
+      "kind": "thm",
+      "name_index": 355322,
+      "statement_sha256": "335e935603eb28e184f529a374a5ba4b36eb5b4afdc52cfb3b43a52cd6ef12fa",
+      "type_index": 7082436
+    },
+    "IPSG3A1.sector_step": {
+      "kind": "thm",
+      "name_index": 355323,
+      "statement_sha256": "f368fbbd53165ac9b1b3e25966ef8f7b782b423b820e8cd6402fd7bc9fb0309b",
+      "type_index": 7082680
+    },
+    "IPSG3A1.sector_witness": {
+      "kind": "thm",
+      "name_index": 355304,
+      "statement_sha256": "bf01f2d58b5b8b300e4cff0fbe0419608e639adfa46f1a175e1041af7bd323cf",
+      "type_index": 7080666
+    },
+    "IPSG3A2.block_cyclic_independent": {
+      "kind": "thm",
+      "name_index": 355325,
+      "statement_sha256": "94c4bcd1da25cfdeb3fa830f403698cd94adcfe8cfb6db37761f6727f82dd08e",
+      "type_index": 7082812
+    },
+    "IPSG3A2.exists_orthogonal_infinite_sectors": {
+      "kind": "thm",
+      "name_index": 355451,
+      "statement_sha256": "02881f261cc1cad8ff77047028863d856a890c6b043620419d96c5b80d2b5844",
+      "type_index": 7093076
+    },
+    "IPSG3A2.geom_identity": {
+      "kind": "thm",
+      "name_index": 355437,
+      "statement_sha256": "9f8cd46ee6e8a1e3b92d69de03d43a818d384618ec973e0bdad7821298bb3431",
+      "type_index": 7090821
+    },
+    "IPSG3A2.geom_zero": {
+      "kind": "thm",
+      "name_index": 355438,
+      "statement_sha256": "18564605ab3ab20ea177318ff2aaf70c7ea996469a248e1798ff3e2ce14b89a4",
+      "type_index": 7091253
+    },
+    "IPSG3A2.index_le_dim": {
+      "kind": "thm",
+      "name_index": 355363,
+      "statement_sha256": "c05d3037f099dee24f1f4ce3d898ee469e54bef361c4a796e9de47c1010a26aa",
+      "type_index": 7084751
+    },
+    "IPSG3A2.inv_phase_sum": {
+      "kind": "thm",
+      "name_index": 355439,
+      "statement_sha256": "d41e682de9f42aac879d75023767ef56bef90716776afc6762664a889062ee95",
+      "type_index": 7091500
+    },
+    "IPSG3A2.not_finite_of_families": {
+      "kind": "thm",
+      "name_index": 355357,
+      "statement_sha256": "cb05e30c4958716de8cba282a126e594e205e45aadf8c25cdf9ce2e0411a3c42",
+      "type_index": 7083217
+    },
+    "IPSG3A2.phase_ne_zero": {
+      "kind": "thm",
+      "name_index": 355403,
+      "statement_sha256": "d6b56f3d5f109b2cabb4ac3d413bdb2b048b6cc3732914752aad9188b2cdbbe7",
+      "type_index": 7089621
+    },
+    "IPSG3A2.phase_powers_distinct": {
+      "kind": "thm",
+      "name_index": 355393,
+      "statement_sha256": "fccc4c0840660e0b27a3107a5b365e57aaaf561ee6035937b4b3ee20c20d534a",
+      "type_index": 7089675
+    },
+    "IPSG3A2.raw": {
+      "kind": "def",
+      "name_index": 355404,
+      "statement_sha256": "2033e1facfd0da5adb54011d9e7fc630489a7b7ea601e76119ccead9ca705f0f",
+      "type_index": 7089899
+    },
+    "IPSG3A2.raw_eigen": {
+      "kind": "thm",
+      "name_index": 355423,
+      "statement_sha256": "34d09a3593fac1ef3a390293d458eb2adab2c9f27297b4885657a58ed33084a9",
+      "type_index": 7090166
+    },
+    "IPSG3A2.raw_sum": {
+      "kind": "thm",
+      "name_index": 355430,
+      "statement_sha256": "b462bfffdaef90bba40c1b4d84749b590babfaa89c665dce0f0c5a10b40e522c",
+      "type_index": 7092050
+    },
+    "IPSG3A2.sector_decomposition": {
+      "kind": "thm",
+      "name_index": 355409,
+      "statement_sha256": "b84bd172b0b709db7db60f228c4490b3aac2ede1fd90f32cc56997636454c315",
+      "type_index": 7092546
+    },
+    "IPSG3A2.sector_independent_family": {
+      "kind": "thm",
+      "name_index": 355374,
+      "statement_sha256": "22bc5aa9f11df4805b34da274f4cfed5c69185c54b556118a0ceba57921248a5",
+      "type_index": 7085890
+    },
+    "IPSG3A2.sector_orthogonal": {
+      "kind": "thm",
+      "name_index": 355386,
+      "statement_sha256": "329ffe63ce525241d64c6f274d4df95b0280becce0f6782eba4a44e5b1122d5c",
+      "type_index": 7088138
+    },
+    "IPSG3B1.InvTrivial": {
+      "kind": "def",
+      "name_index": 355469,
+      "statement_sha256": "d8bc04f665ab803b0ab41b15589e8f78d5b3b5d8201915221c7777641d81739d",
+      "type_index": 7094198
+    },
+    "IPSG3B1.exists_transitive_sectors": {
+      "kind": "thm",
+      "name_index": 355520,
+      "statement_sha256": "2724eb71c48dadec2989c216fc41061eb7f614d290663e8f97a0e413eeb3d2e5",
+      "type_index": 7097786
+    },
+    "IPSG3B1.fourierMap": {
+      "kind": "def",
+      "name_index": 355472,
+      "statement_sha256": "bd5be658deef210f9ec8a7b3db39b4373de5279bf482aad44352df1714693e12",
+      "type_index": 7094297
+    },
+    "IPSG3B1.fourier_apply": {
+      "kind": "thm",
+      "name_index": 355483,
+      "statement_sha256": "dfbbd11b2c112f6448e6c8ef5e47038e7c1b19ba45370c911c4c75e8d50eec1d",
+      "type_index": 7094835
+    },
+    "IPSG3B1.fourier_on_eigen": {
+      "kind": "thm",
+      "name_index": 355490,
+      "statement_sha256": "4f616dde40edfc4066c68c97351c684f4cc2d5d9620ee7d40a8bad2a541d38d1",
+      "type_index": 7095219
+    },
+    "IPSG3B1.fourier_on_shift": {
+      "kind": "thm",
+      "name_index": 355496,
+      "statement_sha256": "ee0ab95f73c570231fb00a79e860da83e52d29258d47cbf330d4503111ff714f",
+      "type_index": 7095487
+    },
+    "IPSG3B1.orbitTest": {
+      "kind": "def",
+      "name_index": 355477,
+      "statement_sha256": "3a84d388e1eba7a1463e5c8914a0e5e21b4e4a265d265cfd96ed604a01eb1219",
+      "type_index": 7094795
+    },
+    "IPSG3B1.orbitTest_closed": {
+      "kind": "thm",
+      "name_index": 355502,
+      "statement_sha256": "6f1a3621baa5bc1f7b3790fcfa3b67901f1bc167ddf466ea5e9ffc44ba2429ea",
+      "type_index": 7096640
+    },
+    "IPSG3B1.orbitTest_invariant": {
+      "kind": "thm",
+      "name_index": 355503,
+      "statement_sha256": "9b3393b2501793ddec3c2bac314b61b9cf0891b1a5abc37666937bb693989073",
+      "type_index": 7096885
+    },
+    "IPSG3B1.sector_transitive": {
+      "kind": "thm",
+      "name_index": 355481,
+      "statement_sha256": "be2c9029e8350294aa74a3ab47cff014687c2bfd866d5f6b4e0d1cbd62d5a1aa",
+      "type_index": 7096978
+    },
+    "IPSG3B2A.bridge": {
+      "kind": "def",
+      "name_index": 355583,
+      "statement_sha256": "2f9cc91159f470ea4031e366001866b8d2bf29dc226fe4bd337e36f9fe2ed05f",
+      "type_index": 7101983
+    },
+    "IPSG3B2A.bridge_dense": {
+      "kind": "thm",
+      "name_index": 355647,
+      "statement_sha256": "bd72282a861ad7dffe21b836304c5438878b446922d9f7d5c7ceba57e80442f0",
+      "type_index": 7102893
+    },
+    "IPSG3B2A.bridge_injective": {
+      "kind": "thm",
+      "name_index": 355659,
+      "statement_sha256": "d2d67532994fe1396a6b17ccf06f32cab843f009edc250d0c52cba2af44cebe9",
+      "type_index": 7103438
+    },
+    "IPSG3B2A.bridge_intertwines": {
+      "kind": "thm",
+      "name_index": 355661,
+      "statement_sha256": "1c49c290155f61f5f5509de8d5a48dc17bc7b07334cb16f131dc05bcc1ac6412",
+      "type_index": 7103772
+    },
+    "IPSG3B2A.closure_invariant": {
+      "kind": "thm",
+      "name_index": 355636,
+      "statement_sha256": "ef2f7e3d6a0079f8896039287c155778d244a654d54bb7d76ad21d487f66c41c",
+      "type_index": 7102638
+    },
+    "IPSG3B2A.exists_quasiaffine_sectors": {
+      "kind": "thm",
+      "name_index": 355741,
+      "statement_sha256": "35c12307f775785034fb23c8d379ac75c97973ac889f9171cd9b2ce846f1b34c",
+      "type_index": 7109892
+    },
+    "IPSG3B2A.operator_dense_range": {
+      "kind": "thm",
+      "name_index": 355680,
+      "statement_sha256": "adad87ba9028272e56af1f3ffd4caa8cfd8dfda4cee536a80ee545d07efe0164",
+      "type_index": 7104409
+    },
+    "IPSG3B2A.operator_injective": {
+      "kind": "thm",
+      "name_index": 355679,
+      "statement_sha256": "e5e1c013a07b135150a902c54e2a8b068e8f3fac77f40d578b0b0580cc0816db",
+      "type_index": 7104192
+    },
+    "IPSG3B2A.operator_ne_zero": {
+      "kind": "thm",
+      "name_index": 355662,
+      "statement_sha256": "f3ad4458cf03bbd36953e461eb043073bb9f57ba94d1cd46546e6842589de0a2",
+      "type_index": 7103816
+    },
+    "IPSG3B2A.pairwise_bridges": {
+      "kind": "thm",
+      "name_index": 355735,
+      "statement_sha256": "a5a6e5f6e4f26b8d8556ca855ac3e7a0adc34fa28b152834faf20f58beebb7c9",
+      "type_index": 7108861
+    },
+    "IPSG3B2A.phase_bridge": {
+      "kind": "thm",
+      "name_index": 355725,
+      "statement_sha256": "4be40ce18f8c69e70cb1813ddfe8bd7976f2ff3ac6c84aa473e4c7d56b2bc108",
+      "type_index": 7108409
+    },
+    "IPSG3B2A.power_injective": {
+      "kind": "thm",
+      "name_index": 355586,
+      "statement_sha256": "19e30ebd3cff71ae960783d63e37506210780b21a1872563b26796761f5b940d",
+      "type_index": 7102166
+    },
+    "IPSG3B2A.power_maps_sector": {
+      "kind": "thm",
+      "name_index": 355582,
+      "statement_sha256": "2fbb123997b9c806a3319c396e7b0898b96c7bff55dd651e000e84972a40018b",
+      "type_index": 7101672
+    },
+    "IPSG3B2A.powers_commute_apply": {
+      "kind": "thm",
+      "name_index": 355585,
+      "statement_sha256": "f6a894f6b19b14e7c92289b6535d99f9da41e68413caad95a20c8cead907da1c",
+      "type_index": 7102054
+    },
+    "IPSG3B2A.restriction": {
+      "kind": "def",
+      "name_index": 355548,
+      "statement_sha256": "3727b92612784d8d92efde69dfb5ad774864c04123e08486beda71ee0bd6667a",
+      "type_index": 7103651
+    },
+    "IPSG3B2A.restriction_decay": {
+      "kind": "thm",
+      "name_index": 355686,
+      "statement_sha256": "f6cb40edd5cdca7419c92c9f834cc02a8eb9f9970440dabb96c064f0c6cf6584",
+      "type_index": 7105585
+    },
+    "IPSG3B2A.restriction_injective": {
+      "kind": "thm",
+      "name_index": 355685,
+      "statement_sha256": "aa324200cce1c9fe2c91ef7c67d0b1e9125aea1d84f1dc9978b7c34ce543b6a2",
+      "type_index": 7104586
+    },
+    "IPSG3B2A.restriction_pow": {
+      "kind": "thm",
+      "name_index": 355692,
+      "statement_sha256": "8cdb08a045a8ee4524b7d4159047106a28c29c46c56791c9e3a1ec3b8146ab1e",
+      "type_index": 7104845
+    },
+    "IPSG3B2A.restriction_pow_bound": {
+      "kind": "thm",
+      "name_index": 355693,
+      "statement_sha256": "52b48efe088e1e3a5849e103fbc553e29b209397806f7ec67442f4ec735923e5",
+      "type_index": 7105248
+    },
+    "IPSG3B2A.restriction_spectral_radius_zero": {
+      "kind": "thm",
+      "name_index": 355724,
+      "statement_sha256": "aa40f8f2dddcafa913bb6f09844e9a1e267f33794f8935abb999ca3149d1ef6a",
+      "type_index": 7107248
+    },
+    "IPSG3B2A.spectral_radius_zero_of_decay": {
+      "kind": "thm",
+      "name_index": 355696,
+      "statement_sha256": "25b55fcd7152ec1c7ef31624e19c932cc2a650ead53ecd3fa5f77e3c86c17ac2",
+      "type_index": 7106219
+    },
+    "IPSG3B2B.exists_invariant_graphs": {
+      "kind": "thm",
+      "name_index": 355854,
+      "statement_sha256": "05ca565827112f5207853d9575bd9aa0ff5646c7a2a4afb5565ddeffc2178810",
+      "type_index": 7121788
+    },
+    "IPSG3B2B.graph": {
+      "kind": "def",
+      "name_index": 355776,
+      "statement_sha256": "3d31e8befc8fb2e0e5ae24f922673bd9a35dbe8b214917a8fca84c6751ee5a62",
+      "type_index": 7118673
+    },
+    "IPSG3B2B.graphMap": {
+      "kind": "def",
+      "name_index": 355769,
+      "statement_sha256": "1e9bfd1eabfc48b26ed7069132214a2aac067c3dea3e21e357ce70df726e18b7",
+      "type_index": 7118620
+    },
+    "IPSG3B2B.graphMap_apply": {
+      "kind": "thm",
+      "name_index": 355788,
+      "statement_sha256": "5123cb9ab83edee0d73f09136a7671dc5dd07c6b2096878218bb14aa8ba8faf2",
+      "type_index": 7119136
+    },
+    "IPSG3B2B.graph_closed": {
+      "kind": "thm",
+      "name_index": 355807,
+      "statement_sha256": "b3a9aa907279a764c33860dfdabc2684b8b9f42169c5ae2a200465af4f28b04e",
+      "type_index": 7119799
+    },
+    "IPSG3B2B.graph_invariant": {
+      "kind": "thm",
+      "name_index": 355832,
+      "statement_sha256": "e21a12f0e7ee520330e73ef7ae992627840004188fbacd1411e12a8c6cdfb19f",
+      "type_index": 7120434
+    },
+    "IPSG3B2B.graph_mem": {
+      "kind": "thm",
+      "name_index": 355787,
+      "statement_sha256": "5ea012405bbd21739432e0cff2358d7b8d7663edd1f0a6d00ed5f0f0b8c1693d",
+      "type_index": 7119111
+    },
+    "IPSG3B2B.graph_ne_bot": {
+      "kind": "thm",
+      "name_index": 355821,
+      "statement_sha256": "301cd8e489ac87464954d480b5b21506a39c581bc31a69408238d182ad380293",
+      "type_index": 7120095
+    },
+    "IPSG3B2B.graph_ne_top": {
+      "kind": "thm",
+      "name_index": 355826,
+      "statement_sha256": "9c208094371104e3ed095aa3df11f434c4c5e61b18812e03ae2712e7e2ae7cbf",
+      "type_index": 7120242
+    },
+    "IPSG3B2B.graph_parameter_injective": {
+      "kind": "thm",
+      "name_index": 355799,
+      "statement_sha256": "d1165b32ee6dd50a80ab3915d634d5fa7d02a67638dea8a3543831f21b426ae8",
+      "type_index": 7119369
+    },
+    "IPSG3B2B.graph_recover": {
+      "kind": "thm",
+      "name_index": 355789,
+      "statement_sha256": "0d553b8419c41b72a29a5c5c295ccf707e4f8aec25e6b22a906c64f42f56b86a",
+      "type_index": 7119164
+    },
+    "IPSG3B2B.graph_two_sectors": {
+      "kind": "thm",
+      "name_index": 355841,
+      "statement_sha256": "e482e5b678abcf7cec4b023f11b81548ed2d309547d464277976c4c95bf6e97b",
+      "type_index": 7120678
+    },
+    "IPSG3B2B.sector_graphs": {
+      "kind": "thm",
+      "name_index": 355846,
+      "statement_sha256": "f6576ee2ed0caa125b49b658a98630c91e1565f4fd2fc80c3f3fec755e437919",
+      "type_index": 7120969
+    },
+    "IPSG3B2B.sourceProj": {
+      "kind": "def",
+      "name_index": 355777,
+      "statement_sha256": "0429eef960fa2ead3dd3a7cfa79e9f65f20708a04060126a6e0f5f880a55cba0",
+      "type_index": 7118698
+    },
+    "IPSG3B2B.sourceProj_fix": {
+      "kind": "thm",
+      "name_index": 355778,
+      "statement_sha256": "b5e02e3c50878d0502af0fe32636f7d82d7159da17b0ea04312f7eb2c4c942bf",
+      "type_index": 7118729
+    },
+    "IPSG3B2B.sourceProj_kill": {
+      "kind": "thm",
+      "name_index": 355786,
+      "statement_sha256": "7d7da2f7a5a6c80a12cdba0ee06a29ae31b643124137f407181432b541b1b2ce",
+      "type_index": 7118976
+    },
+    "IPSG3C1.DivisorData": {
+      "kind": "types",
+      "name_index": 355883,
+      "statement_sha256": "baa4a81b997238b7b43b7499ab9c5e2ee67c05f52ebf7b8c0702b817edf9acc1",
+      "type_index": 7136025
+    },
+    "IPSG3C1.coarseSpec": {
+      "kind": "def",
+      "name_index": 355895,
+      "statement_sha256": "33695dd47e1e1443ae0c3040db72cfbf882976f56d019e8de038650397be2d26",
+      "type_index": 7136487
+    },
+    "IPSG3C1.coarse_order": {
+      "kind": "thm",
+      "name_index": 355906,
+      "statement_sha256": "afda3ac90a3266bc31beeb404804967bc329949819db66b17d7463d5af9546fe",
+      "type_index": 7136837
+    },
+    "IPSG3C1.coarse_primitive": {
+      "kind": "thm",
+      "name_index": 355907,
+      "statement_sha256": "aa01e96edb0320ef026e1c4479d7ec41cb35c0c88c1ec81cac3806953b9f536c",
+      "type_index": 7137022
+    },
+    "IPSG3C1.divisor_data": {
+      "kind": "thm",
+      "name_index": 355910,
+      "statement_sha256": "c4bd33791e0c0febd2a821b3532467ecfe5e81018ee8aee368ec2ce7fd06698a",
+      "type_index": 7137917
+    },
+    "IPSG3C1.exists_divisor_hierarchy": {
+      "kind": "thm",
+      "name_index": 355925,
+      "statement_sha256": "f6fac6c85a31ad1bc8ea967aa01d131568890df89f06eec3eb736d8403482a2e",
+      "type_index": 7138436
+    },
+    "IPSG3C1.factor_pos": {
+      "kind": "thm",
+      "name_index": 355898,
+      "statement_sha256": "b0398105f1b025f20d79dfa40bb080080d73d1e7964866d815907f5602defb7c",
+      "type_index": 7136758
+    },
+    "IPSG3C1.fine_le_coarse": {
+      "kind": "thm",
+      "name_index": 355916,
+      "statement_sha256": "97f3498e06a716257569d7cf819d21fca9e78d7ae9336de3890cf31b33eecc61",
+      "type_index": 7137574
+    },
+    "IPSG3C1.gcd_data": {
+      "kind": "thm",
+      "name_index": 355954,
+      "statement_sha256": "cf4e8da5ad7b02501710cbe22883c502820a6e6affeedb8bce76f6f77e44f0fa",
+      "type_index": 7144034
+    },
+    "IPSG3C1.power_grade": {
+      "kind": "thm",
+      "name_index": 355909,
+      "statement_sha256": "83f666e550aeaabcf77701eaea2a7610d294cc1b88baf2197e74290274c39c07",
+      "type_index": 7137207
+    },
+    "IPSG3C1.power_norm": {
+      "kind": "thm",
+      "name_index": 355908,
+      "statement_sha256": "45efe54fee6fc36520f94152e7e3932f656a9c5e533ed61be8759123fa0e9eda",
+      "type_index": 7137131
+    },
+    "IPSG3C2A.circle_phase_separates": {
+      "kind": "thm",
+      "name_index": 356268,
+      "statement_sha256": "41c76c36fbed7ed7a3ff7e9409afd120ddbf2d436aebd35585c8e5be78ee4062",
+      "type_index": 7149735
+    },
+    "IPSG3C2A.eigenvalue_ne_zero": {
+      "kind": "thm",
+      "name_index": 356308,
+      "statement_sha256": "d25da34aaaaf4b833c04719b78348e65a44580c907e8741583cbd202723eee4b",
+      "type_index": 7149841
+    },
+    "IPSG3C2A.joint_weight_tail_orthogonal": {
+      "kind": "thm",
+      "name_index": 356309,
+      "statement_sha256": "9ba1e4c34ae2a209e36bc07e32417397bce6cb679f1a28a6fd2c77b315369db7",
+      "type_index": 7150005
+    },
+    "IPSG3C2A.no_circle_common_weight": {
+      "kind": "thm",
+      "name_index": 356344,
+      "statement_sha256": "c4567cd06aa614dec863e0d1f5047aaea41da7b4b3f455d48e00014a97f938d3",
+      "type_index": 7151002
+    },
+    "IPSG3C2A.no_separating_joint_weight": {
+      "kind": "thm",
+      "name_index": 356326,
+      "statement_sha256": "07de6d6682eccc8a033319ba154c81d8532ccb5bd4ca24d8b840b1924098c9a2",
+      "type_index": 7150807
+    },
+    "IPSG3C2A.orthogonalTo": {
+      "kind": "def",
+      "name_index": 356312,
+      "statement_sha256": "91fd653f5b02b11dc345823656d9d36224daa80e403996491e11a13f4ef529ed",
+      "type_index": 7150286
+    },
+    "IPSG3C2A.orthogonalTo_closed": {
+      "kind": "thm",
+      "name_index": 356323,
+      "statement_sha256": "67c4419c634e6248c5fcd6d7915d8b9450638f1c7d2a869e09f7372178d32816",
+      "type_index": 7150410
+    },
+    "IPSG3C2A.tail_orbit_obstruction": {
+      "kind": "thm",
+      "name_index": 356317,
+      "statement_sha256": "885135d845dbd8239fc185ce630b444534a0d44fdd347049634a58dda3555ac9",
+      "type_index": 7150499
+    },
+    "IPSG3C2B.A1": {
+      "kind": "def",
+      "name_index": 356346,
+      "statement_sha256": "89555f2278e5cf18539797a9b852e4fe8459ab692387ae4dd9d79a965ef9d726",
+      "type_index": 0
+    },
+    "IPSG3C2B.ambient_nonzero": {
+      "kind": "thm",
+      "name_index": 356347,
+      "statement_sha256": "8563f114ecd0d74846f41afb0c57d948517021c19d882d48e9e094b91f96e2e6",
+      "type_index": 7151025
+    },
+    "IPSG3C2B.exists_common_weight": {
+      "kind": "thm",
+      "name_index": 372436,
+      "statement_sha256": "8203efee8c54f052e2fd2e1aa8b68303b949becbdf565bc0c42a6c9eaeb7abad",
+      "type_index": 7521208
+    },
+    "IPSG3C2B.exists_nonzero_coeff": {
+      "kind": "thm",
+      "name_index": 371692,
+      "statement_sha256": "793a187d49766bd73407113d459e5ee6ebce2bfbf1c4f8e5a3f3a898b341437a",
+      "type_index": 7503456
+    },
+    "IPSG3C2B.fourier_translate": {
+      "kind": "thm",
+      "name_index": 372423,
+      "statement_sha256": "d909e2d0b40e23888334911c0fa1b6770109129f692c79650f0469a6756b9357",
+      "type_index": 7520393
+    },
+    "IPSG3C2B.no_strong_circle_grading": {
+      "kind": "thm",
+      "name_index": 372437,
+      "statement_sha256": "46db6bb0b575dd451668f6ff1bd3dbeaef717de3349a84f261336c5af85fa26e",
+      "type_index": 7521490
+    },
+    "IPSG3C2B.no_strong_circle_grading_of_nonzero": {
+      "kind": "thm",
+      "name_index": 372455,
+      "statement_sha256": "e3d9196d8157d83a99551c25435c1c57cba3b30dcd22482af41e005e2ec3178f",
+      "type_index": 7521738
+    },
+    "IPSG3C2B.orbitCoeff": {
+      "kind": "def",
+      "name_index": 360643,
+      "statement_sha256": "d8435f17492b7bde862ebd63d9584e4fd696a913b1218ce216ad87a5462ce8de",
+      "type_index": 7226325
+    },
+    "IPSG3C2B.orbitCoeff_weight": {
+      "kind": "thm",
+      "name_index": 372434,
+      "statement_sha256": "aa884ac1a61f53caa5f0152892171e46b4e86029d85f8afe0087ea9dd286d2ee",
+      "type_index": 7520621
+    },
+    "IPSG3C2B.orbitIntegrand": {
+      "kind": "def",
+      "name_index": 356470,
+      "statement_sha256": "bc26910335bcfc0d2aab94d6096eb41bb3435f0710064ba184ba114c1decf7b5",
+      "type_index": 7226251
+    },
+    "IPSG3C2B.orbitIntegrand_integrable": {
+      "kind": "thm",
+      "name_index": 360850,
+      "statement_sha256": "3d20edfd398b5fb31ddb542da11e739286e403859973bac1ccc8dc5a3d16ccaf",
+      "type_index": 7231125
+    },
+    "IPSG3C2B.scalar_fourier_zero": {
+      "kind": "thm",
+      "name_index": 371686,
+      "statement_sha256": "890579e624629b19f03ad7d4ad319bfdde63a708c09c138ec221fc272a648944",
+      "type_index": 7503298
+    },
+    "IPSQ1.ell_X_pow": {
+      "kind": "thm",
+      "name_index": 351471,
+      "statement_sha256": "336c8ff51c5869b00c9f093db592e4d30c3ddbb8fc3d68a86af3031411a118e2",
+      "type_index": 6893355
+    },
+    "IPSQ1.exponent_bound": {
+      "kind": "thm",
+      "name_index": 372456,
+      "statement_sha256": "437dbfde0e76a8165743d342c17b5c66dd35b06a17197174f274444ebf1d7d52",
+      "type_index": 7521785
+    },
+    "IPSQ1.limit_power_bound": {
+      "kind": "thm",
+      "name_index": 372748,
+      "statement_sha256": "1ee0563a2cefb52f73d5da013dfc7d6d37470b1120be41375dfe73eedd0c4c9b",
+      "type_index": 7568322
+    },
+    "IPSQ1.schedule_bound": {
+      "kind": "thm",
+      "name_index": 372749,
+      "statement_sha256": "8e23ef9c8b22f5084670df6dc1fc5a0b232259e935a42ce45c12e4bb3f0cb7a5",
+      "type_index": 7569018
+    },
+    "IPSQ2.Lconst_power_lower": {
+      "kind": "thm",
+      "name_index": 352021,
+      "statement_sha256": "69b7a8ba87edc560f69fad9768d845e3ec94155b4eefbd85aa519109a192778f",
+      "type_index": 6943940
+    },
+    "IPSQ2.annihilator_coeff_zero": {
+      "kind": "thm",
+      "name_index": 352048,
+      "statement_sha256": "252a1623d687d45600fe07b1118b924ee8ca1b01bad1848fe5b44a8a1badb066",
+      "type_index": 6941656
+    },
+    "IPSQ2.block_power_ne_zero": {
+      "kind": "thm",
+      "name_index": 352029,
+      "statement_sha256": "7a83fd4758b17e3f95db09ad733ac612001c8c1ea9883fcee6e49264fd440c02",
+      "type_index": 6941216
+    },
+    "IPSQ2.coeffBound_power_lower": {
+      "kind": "thm",
+      "name_index": 352063,
+      "statement_sha256": "f52888e7254a201652c432e63522a0d52f9e0fcaffac114f8324da6fa09b2f49",
+      "type_index": 6941897
+    },
+    "IPSQ2.terminal_budget": {
+      "kind": "thm",
+      "name_index": 352108,
+      "statement_sha256": "3e04ab7072831e87a4b966be543fe738df46925726c16a73deb006d10d4f54b9",
+      "type_index": 6945211
+    },
+    "IPSQ3A.enlarged_terminal_norm_bound": {
+      "kind": "thm",
+      "name_index": 346716,
+      "statement_sha256": "d1204ffe662fcd9b703d734e7c5f28d8884c455a901b4a20dddae74638b06c42",
+      "type_index": 6604482
+    },
+    "IPSQ3A.lift_shift_commute": {
+      "kind": "thm",
+      "name_index": 346684,
+      "statement_sha256": "18348fdf8371e8101e0e65d0d080a530e9f148e4b8fc3b184ab6c250e83794f4",
+      "type_index": 6601790
+    },
+    "IPSQ3A.lift_terminal_diag_zero": {
+      "kind": "thm",
+      "name_index": 346691,
+      "statement_sha256": "fbfb96351ed7df19e87b3e115834e341545dedfda189e6d13ff9b54e1ed9ff64",
+      "type_index": 6602129
+    },
+    "IPSQ3A.pure_shift_power": {
+      "kind": "thm",
+      "name_index": 346697,
+      "statement_sha256": "9efedbf823dd97966ce68a4e7e2766a78cad03d4f36a75195130b7dd91a39714",
+      "type_index": 6602566
+    },
+    "IPSQ3A.slot_terminal_identity": {
+      "kind": "thm",
+      "name_index": 346704,
+      "statement_sha256": "f4143e8138ab9f05068ff9acecebf15597fecf7f14b23dfdcacada9bf70b19d0",
+      "type_index": 6603273
+    },
+    "IPSQ3A.slot_terminal_norm_bound": {
+      "kind": "thm",
+      "name_index": 346710,
+      "statement_sha256": "1559b7efef831adc3b1cb642eab3ed0c57efae667196ea3cdb9da3457dd1da45",
+      "type_index": 6603953
+    },
+    "IPSQ3A.terminal_factor": {
+      "kind": "thm",
+      "name_index": 346518,
+      "statement_sha256": "ad7da5c4f9e7288d8c3ed06f269dfdfea9b26ddddb5a50d3d9df53e0ccd5aa5e",
+      "type_index": 6598563
+    },
+    "IPSQ3A.terminal_transfer": {
+      "kind": "thm",
+      "name_index": 346512,
+      "statement_sha256": "b0eb54e5ab25960993364ed6bb4fdd69dbaaed5c6196637d713e6ac9ff8b2ae1",
+      "type_index": 6598114
+    },
+    "IPSQ3B.exists_S_witnessed": {
+      "kind": "thm",
+      "name_index": 372750,
+      "statement_sha256": "9fdd5628a8ef21754ca57f8c8a676957a0f7444f24edbbbfddb3f4c1bf0914d2",
+      "type_index": 7574293
+    },
+    "IPSQ3B.exists_chain_witnessed": {
+      "kind": "thm",
+      "name_index": 372762,
+      "statement_sha256": "2d13ec3cef4591eb98bfc1da9e23b8465f6a821fc90c8b9f742fddd5423dc0d7",
+      "type_index": 7569247
+    },
+    "IPSQ3B.lift_sing": {
+      "kind": "thm",
+      "name_index": 372826,
+      "statement_sha256": "bed9bf0cc33fa1e47e95e33118e9ab4e3bb239837a52fdd84c05a4efb33bc827",
+      "type_index": 2637062
+    },
+    "IPSQ3B.terminal_layer_transfer": {
+      "kind": "thm",
+      "name_index": 346501,
+      "statement_sha256": "c0ed82ab7a6f64e57bee502dd77b1aea805e48bd9d2a64074dee2a38e74fc47f",
+      "type_index": 6597021
+    },
+    "IPSQ4A.lemma2_witnessed": {
+      "kind": "thm",
+      "name_index": 372846,
+      "statement_sha256": "d32c735d415a3de2bdddf31d3b44638f13c8168bcb13ac18f00e046c9d8c31bb",
+      "type_index": 7580929
+    },
+    "IPSQ4B.exists_next_witnessed": {
+      "kind": "thm",
+      "name_index": 372882,
+      "statement_sha256": "48e6b185d7c7afb13c1244113000ce8f5b2194b0a53a043cac7c7f996dfa79b9",
+      "type_index": 7591301
+    },
+    "IPSQ4B.exists_witness_tower": {
+      "kind": "thm",
+      "name_index": 372955,
+      "statement_sha256": "220ff74b50da74d75db4119d8e4494aaed8df9c07a56bed22faf70d0e939660f",
+      "type_index": 7602901
+    },
+    "IPSQ4B.wTower": {
+      "kind": "def",
+      "name_index": 372919,
+      "statement_sha256": "774490fc251663cf9559867aaab20872a0adcc0a4ae67718cdf5ec0dafb33fde",
+      "type_index": 6853637
+    },
+    "IPSQ4B.witness_dimension_step": {
+      "kind": "thm",
+      "name_index": 372957,
+      "statement_sha256": "0bd33656f972e3fda4c939630c0b43b838c2af3640e4f5a434a4920183b0e050",
+      "type_index": 7602924
+    },
+    "IPSQ4B.witness_limit_power_bound": {
+      "kind": "thm",
+      "name_index": 372958,
+      "statement_sha256": "80f9c262a4151fc46d8b87e9e75454254ea2ac79f4ea2135c2480396ba08ef91",
+      "type_index": 7602978
+    },
+    "IPSQ4B.witness_schedule_bound": {
+      "kind": "thm",
+      "name_index": 372959,
+      "statement_sha256": "5f77ac19837594a404981c64ed9698ff778150639c483129e28cf53aad84bb93",
+      "type_index": 7603674
+    },
+    "IPSQ4B.witness_terminal_step": {
+      "kind": "thm",
+      "name_index": 372961,
+      "statement_sha256": "13892994b6ebfa2e66fa7207a4eaac3fb64a6616a7f73b295fb758e4eca2eab8",
+      "type_index": 7603740
+    },
+    "IPSQ5.budget_controls_terminal": {
+      "kind": "thm",
+      "name_index": 372964,
+      "statement_sha256": "0292379bcb05ba872c302462fcc3daa158b6bba89b981b2eb48c4f1a9935f145",
+      "type_index": 7604811
+    },
+    "IPSQ5.dim_ge_three": {
+      "kind": "thm",
+      "name_index": 372968,
+      "statement_sha256": "a20d1f9bf9ae40f72dcf5361a989acc1174742cb2cc7eac2e99ee4df2cf4e49b",
+      "type_index": 7604045
+    },
+    "IPSQ5.dim_positive": {
+      "kind": "thm",
+      "name_index": 372966,
+      "statement_sha256": "e7c1256763d7cd5abb4bbd5b87297ddb5a259e66a65d1dbd0b366ff63268c683",
+      "type_index": 7603749
+    },
+    "IPSQ5.dim_step": {
+      "kind": "thm",
+      "name_index": 372975,
+      "statement_sha256": "b2c21be53c98e41cf91539dcd2e607d30d0968078383880cc0b74c58fb86b0b2",
+      "type_index": 7604039
+    },
+    "IPSQ5.dim_zero": {
+      "kind": "thm",
+      "name_index": 372995,
+      "statement_sha256": "3e7f122d7e6b3077f968a1b70f429c74d86992f70d7badd59a25c34cb12f0104",
+      "type_index": 7607014
+    },
+    "IPSQ5.first_terminal_bound": {
+      "kind": "thm",
+      "name_index": 372996,
+      "statement_sha256": "988ab083e28ce3ed95f2783f3ba5cc5a48d161d94df9cd46459d8bc590891b68",
+      "type_index": 7607456
+    },
+    "IPSQ5.integer_exponent_growth": {
+      "kind": "thm",
+      "name_index": 373003,
+      "statement_sha256": "516e7d855c3935307979d8aed6e32ee12ed484bef5fc3a10bd3fcac666129df5",
+      "type_index": 7005671
+    },
+    "IPSQ5.limit_geometric_bound": {
+      "kind": "thm",
+      "name_index": 373025,
+      "statement_sha256": "8823989bdfc9d193631c68a6ad1acf07f1760dbdbd09913fc1590d625757d9ab",
+      "type_index": 7609807
+    },
+    "IPSQ5.slots_lower": {
+      "kind": "thm",
+      "name_index": 372967,
+      "statement_sha256": "2fffb1acfb945733a253037aaf8e22de0a375b9bea9e8de59538736472285046",
+      "type_index": 7603757
+    },
+    "IPSQ5.spectral_value_bound": {
+      "kind": "thm",
+      "name_index": 373026,
+      "statement_sha256": "538929f3fdc4f6edb6fb8f111a01a5065d2d9cc0ba1fea8c31739c481c4c1e4b",
+      "type_index": 7609932
+    },
+    "IPSQ5.spectral_value_zero": {
+      "kind": "thm",
+      "name_index": 373028,
+      "statement_sha256": "282d016cf12eafd6890529af6327f7472776b10503e4e3a48e1ca2d6f17b95e2",
+      "type_index": 7610065
+    },
+    "IPSQ5.tau_le_terminal": {
+      "kind": "thm",
+      "name_index": 373023,
+      "statement_sha256": "d71a23c60eb00d29f1ae081bc02fe251b9d9d79d6c53a2e284dcf8522ca13d33",
+      "type_index": 7608723
+    },
+    "IPSQ5.terminal_geometric_bound": {
+      "kind": "thm",
+      "name_index": 373017,
+      "statement_sha256": "2459f0619f059dfb653e91cc321db0db16fa5bf01709cf26c3f555378e76e073",
+      "type_index": 7609670
+    },
+    "IPSQ5.terminal_pos": {
+      "kind": "thm",
+      "name_index": 372983,
+      "statement_sha256": "c78b9b4c7abedbb9e70fb2318fa057b86ddca79840b6234effd3754cb76d91c9",
+      "type_index": 7604737
+    },
+    "IPSQ5.terminal_recurrence": {
+      "kind": "thm",
+      "name_index": 373024,
+      "statement_sha256": "9bd72bcbf7e25c079133b662e573055454bb3296aa0ad059fbc5c9484bf11590",
+      "type_index": 7609479
+    },
+    "IPSQ5.terminal_zero": {
+      "kind": "thm",
+      "name_index": 373002,
+      "statement_sha256": "441d6e8e1703bae5a839c5de3b42e80b2c5023647f56fd23095fdb29e56f7ef7",
+      "type_index": 7607449
+    },
+    "IPSQ5.witness_spectral_radius_zero": {
+      "kind": "thm",
+      "name_index": 373036,
+      "statement_sha256": "9d5143ab819c41b6d852145b937f36ac3e58b6212a1b19e85090793c38a55325",
+      "type_index": 7610097
+    },
+    "IPSQ6.exists_quantitative_quasinilpotent": {
+      "kind": "thm",
+      "name_index": 373049,
+      "statement_sha256": "948f17c19d25b01b57c14cc264729eeaf20c0f2be66aa5b1399cbe95ef22de99",
+      "type_index": 7610321
+    },
+    "IPSQ6.exists_quasinilpotent_no_invariant_subspace": {
+      "kind": "thm",
+      "name_index": 373050,
+      "statement_sha256": "84c7e46f4f7487a45eb67af971c0bd5d4de62f932c8d3c951039bf676e7775db",
+      "type_index": 7610428
+    },
+    "IPSR1A.Op": {
+      "kind": "def",
+      "name_index": 373068,
+      "statement_sha256": "0f6d64510106f19b6a9ca527ba4c3b6d3d0a47d5f3d2fd09a44f50c4e1c4f1f3",
+      "type_index": 0
+    },
+    "IPSR1A.commutant_dense_range": {
+      "kind": "thm",
+      "name_index": 373072,
+      "statement_sha256": "0d794f53ed94b6b928abfa983f0c2478f810fd0f7a78c9f33e3889bf9e737d3b",
+      "type_index": 7610601
+    },
+    "IPSR1A.commutant_idempotent": {
+      "kind": "thm",
+      "name_index": 373074,
+      "statement_sha256": "9fdbef47f51d4254b0654f145eae56fa70965e508afc9a534fd51843fb248451",
+      "type_index": 7611225
+    },
+    "IPSR1A.commutant_injective": {
+      "kind": "thm",
+      "name_index": 373073,
+      "statement_sha256": "3cf068d62bfa21fcf5b09631f6224d42328e3922264fb43855cd7d69bc443339",
+      "type_index": 7610906
+    },
+    "IPSR1A.commutant_no_left_zero_divisor": {
+      "kind": "thm",
+      "name_index": 373075,
+      "statement_sha256": "e94430e72283a433e43ab7b1b5dd0af5f5431e6df827416e3d816723cfb52702",
+      "type_index": 7611295
+    },
+    "IPSR1A.commute_apply": {
+      "kind": "thm",
+      "name_index": 373071,
+      "statement_sha256": "146daaea758f57a51e8a38eab03a3c41026463f493e0ed14f0beaf302bf8e511",
+      "type_index": 7610562
+    },
+    "IPSR1A.generated": {
+      "kind": "def",
+      "name_index": 373598,
+      "statement_sha256": "182645c91672cf6b0d6a325c3a7cf5a59d3b37dbbb7efd7064b9cf30d884073b",
+      "type_index": 7620616
+    },
+    "IPSR1A.generated_baseline": {
+      "kind": "thm",
+      "name_index": 374171,
+      "statement_sha256": "7358556b9a52664a7643bc000c67a513fcc598d71ee6f0d121ee7560d6e5edc1",
+      "type_index": 7625475
+    },
+    "IPSR1A.generated_closed": {
+      "kind": "thm",
+      "name_index": 373701,
+      "statement_sha256": "15910a8a3e54b19e69a896a6e41e531da82da2aed21d44617486cc0d449cc7e7",
+      "type_index": 7621103
+    },
+    "IPSR1A.generated_commutative": {
+      "kind": "thm",
+      "name_index": 374168,
+      "statement_sha256": "b666c18946b9f26a4efb8b5a54a0f30dd1486634cef43daa91ff15725ae99775",
+      "type_index": 7625363
+    },
+    "IPSR1A.generated_commutes_generator": {
+      "kind": "thm",
+      "name_index": 374167,
+      "statement_sha256": "17c61c9bcae8ebc06b22e1db5e99ec0c4127c38309b418024508701a190ee208",
+      "type_index": 7625344
+    },
+    "IPSR1A.generated_commutes_with": {
+      "kind": "thm",
+      "name_index": 374166,
+      "statement_sha256": "a07ff9f0e427400bffd1e9d79397cc999d39fbc75daec82285f9f94e8590c46b",
+      "type_index": 7625202
+    },
+    "IPSR1A.generated_complete": {
+      "kind": "thm",
+      "name_index": 373715,
+      "statement_sha256": "5bb56cc3e131838ddec23058c8fc4c7da2a884d5c0706082c7821124a998bf71",
+      "type_index": 7621308
+    },
+    "IPSR1A.generated_mem": {
+      "kind": "thm",
+      "name_index": 373678,
+      "statement_sha256": "e4a655493c9e77c831004c2d7a1f457f8df01771bc187e3679ded079580cacb8",
+      "type_index": 7621018
+    },
+    "IPSR1A.generated_minimal": {
+      "kind": "thm",
+      "name_index": 374184,
+      "statement_sha256": "8723afd06fe69d820f088d69cfc7e60ec5ebc1a8ed0d13c32f1feb1067c3acb2",
+      "type_index": 7625695
+    },
+    "IPSR1A.generated_no_zero_divisors": {
+      "kind": "thm",
+      "name_index": 374185,
+      "statement_sha256": "bb3f9c92a2abca8d4c5fe6985a62d305a12cd56fe154464a32347d09a98f8e04",
+      "type_index": 7625724
+    },
+    "IPSR1A.generated_nonzero": {
+      "kind": "thm",
+      "name_index": 373716,
+      "statement_sha256": "04c1b0480d791fbc62d9d954470a15b7635ca0f13c6fa7fa3deaa6c4a64e9b84",
+      "type_index": 7621376
+    },
+    "IPSR1A.generated_pow_mem": {
+      "kind": "thm",
+      "name_index": 374186,
+      "statement_sha256": "98c1590cb4d79e54874e21bec7510262948b2f4b96867c310b6126faff7af5da",
+      "type_index": 7625776
+    },
+    "IPSR1A.generated_quasiaffinity": {
+      "kind": "thm",
+      "name_index": 374170,
+      "statement_sha256": "63e1621ed1a305318ada0f324c6c5e8c460cdf775e6fbf0fd97bacd20f844fc5",
+      "type_index": 7625406
+    },
+    "IPSR1A.generated_transitive": {
+      "kind": "thm",
+      "name_index": 374169,
+      "statement_sha256": "b0fd321644a7738a5bbc50027a1847c7b1af87207d6756002cee12c4febd0aed",
+      "type_index": 7625391
+    },
+    "IPSR1B1.radius_eq_of_pow_norm_eq": {
+      "kind": "thm",
+      "name_index": 374910,
+      "statement_sha256": "14681ee8bc076e1e0ff50bc3124999fdb5e0214efbb9959d2494727bd0821db0",
+      "type_index": 7649690
+    },
+    "IPSR1B1.radius_zero_mem_jacobson": {
+      "kind": "thm",
+      "name_index": 374988,
+      "statement_sha256": "104aab1313831697e3baacf3763a3428a4bdb122265b95b176fe0de601771fc0",
+      "type_index": 7653274
+    },
+    "IPSR1B1.radius_zero_mul_of_commute": {
+      "kind": "thm",
+      "name_index": 374976,
+      "statement_sha256": "e4dfe6fa8a5544ae6dcb0cd54515952699027025e1a7c46b9b6c5b540a688fd8",
+      "type_index": 7652217
+    },
+    "IPSR1B1.small_power": {
+      "kind": "thm",
+      "name_index": 374946,
+      "statement_sha256": "7014e9921bd46f17a6c9a042c60bd7d0361922b0f944dae8c08b2830ae4b4042",
+      "type_index": 7651469
+    },
+    "IPSR1B2.generated_le_radicalImage": {
+      "kind": "thm",
+      "name_index": 375563,
+      "statement_sha256": "cbe9e5bdf0374d83a430755361379f5ef26e2ce3c4d1766c848fbe6ad9a48d06",
+      "type_index": 7660251
+    },
+    "IPSR1B2.generated_no_idempotent": {
+      "kind": "thm",
+      "name_index": 375581,
+      "statement_sha256": "53db9155c2212947bf7a5b2427761ae60a2d6d65894ed646075b009552a638a7",
+      "type_index": 7660910
+    },
+    "IPSR1B2.generator_mem_radicalImage": {
+      "kind": "thm",
+      "name_index": 375562,
+      "statement_sha256": "88a89d1865c8c4c9af00fce544356505ae4f67af4407ef46174a85a676d2d486",
+      "type_index": 7660051
+    },
+    "IPSR1B2.jacobson_closed": {
+      "kind": "thm",
+      "name_index": 375497,
+      "statement_sha256": "6ce834a053b03bd7defa9b233ffebe75fe5f5a760119fe52c466011602699ca0",
+      "type_index": 7658747
+    },
+    "IPSR1B2.one_not_mem_generated": {
+      "kind": "thm",
+      "name_index": 375580,
+      "statement_sha256": "ffc7a76b214affdebf930b38289ae32bb248798ec51e231c9c679c13e2eb2096",
+      "type_index": 7660887
+    },
+    "IPSR1B2.one_not_mem_radicalImage": {
+      "kind": "thm",
+      "name_index": 375571,
+      "statement_sha256": "b00b9bc46f240caab57fafb0934ef0b3f5536846c521add773072d60ad10a63d",
+      "type_index": 7660414
+    },
+    "IPSR1B2.radicalImage": {
+      "kind": "def",
+      "name_index": 375002,
+      "statement_sha256": "731f5bc9dd64dbdb4c244c103d9523702a5d216995481fa3cf0ea914e6a52432",
+      "type_index": 7620616
+    },
+    "IPSR1B2.radicalImage_closed": {
+      "kind": "thm",
+      "name_index": 375543,
+      "statement_sha256": "5f6104da39930639bfa15dcdf2d1c10b179b1b5b7fe9eacd99b3906fc4baf652",
+      "type_index": 7659776
+    },
+    "IPSR1B2.radicalImage_eq_generated": {
+      "kind": "thm",
+      "name_index": 375763,
+      "statement_sha256": "0813f6b93ed77e8bf6c7ad13c27ef5f5a0f915053985c44f662c3f043e22ba8f",
+      "type_index": 7665224
+    },
+    "IPSR1B2.scalarPlus": {
+      "kind": "def",
+      "name_index": 375590,
+      "statement_sha256": "af44b1617930c37df22c104752a5241f5cac7e0461d4faafdcf3d293aa2b9c54",
+      "type_index": 7662503
+    },
+    "IPSR1B2.scalarPlus_closed": {
+      "kind": "thm",
+      "name_index": 375743,
+      "statement_sha256": "fe0f02e1e8cc9c6a984f42a720e7b6f4a87d6999cedc33580a8f1e200379ab59",
+      "type_index": 7664268
+    },
+    "IPSR1B2.unital_decomposition": {
+      "kind": "thm",
+      "name_index": 375762,
+      "statement_sha256": "8a4b094789ef09be308c04727e159450774ae2554d6d99d7353ce7c2caaa76c3",
+      "type_index": 7664976
+    },
+    "IPSR2A.fixed": {
+      "kind": "def",
+      "name_index": 375778,
+      "statement_sha256": "39f916b9098852bacd65d038bc94d3bdd56155c3ee17f20b0408848307658527",
+      "type_index": 7667435
+    },
+    "IPSR2A.fixed_closed": {
+      "kind": "thm",
+      "name_index": 375891,
+      "statement_sha256": "68093a729fb073d095ce58f835d78bd2fe010d634a2c0dfda1660b9be16eb876",
+      "type_index": 7667593
+    },
+    "IPSR2A.fixed_le_radicalImage": {
+      "kind": "thm",
+      "name_index": 375892,
+      "statement_sha256": "7bc9dd5d1f48b6c96ccda5ca7e30fb299219cc376b67e795df88ef137ffc2934",
+      "type_index": 7667690
+    },
+    "IPSR2A.fixed_mem_iff": {
+      "kind": "thm",
+      "name_index": 375884,
+      "statement_sha256": "7216df337ab0133b99c23c62dd3bea6d9fbda6b41b997f3244aa5571086c417b",
+      "type_index": 7667494
+    },
+    "IPSR2A.fixed_nonzero": {
+      "kind": "thm",
+      "name_index": 375899,
+      "statement_sha256": "c1f06190ab00bb92900500159734dd01bc8abb10082426fe55994a6d28e4eb5d",
+      "type_index": 7668328
+    },
+    "IPSR2A.fixed_power_mem": {
+      "kind": "thm",
+      "name_index": 375893,
+      "statement_sha256": "b31730b32d3d2bf4e47e0f1ccda3741dfaaa00d0b425867be8befc4ad431099d",
+      "type_index": 7668144
+    },
+    "IPSR2A.fixed_sector_faithful": {
+      "kind": "thm",
+      "name_index": 375900,
+      "statement_sha256": "2cb56263947676799077ad3a8c73ec5d475b6cf010a2c1f0ab147e9fe2223953",
+      "type_index": 7668431
+    },
+    "IPSR2A.fixed_sector_preserving": {
+      "kind": "thm",
+      "name_index": 375906,
+      "statement_sha256": "9a4ec96c0616ace1a0b845e4e75081a1c220efe5e4641520a28b2a53f33874fd",
+      "type_index": 7668641
+    },
+    "IPSR2A.fixed_sector_transitive": {
+      "kind": "thm",
+      "name_index": 375907,
+      "statement_sha256": "650b45b9c02971ee47290aa0f01b5237680ce3286d9026a4042a032e6840b2cc",
+      "type_index": 7668768
+    },
+    "IPSR2A.generator_not_fixed": {
+      "kind": "thm",
+      "name_index": 375908,
+      "statement_sha256": "8e080b0c12ddc60972df50419b12e3f6bda4103b0daa04ea947d3099bba5b556",
+      "type_index": 7668819
+    },
+    "IPSR2A.power_algebra_le_fixed": {
+      "kind": "thm",
+      "name_index": 375910,
+      "statement_sha256": "37d050c4c1e0f67a32a3a62b4da5614cd8a08f44d6bd05e9f82f63013c10bd13",
+      "type_index": 7669147
+    },
+    "IPSR2B1.conjugate": {
+      "kind": "def",
+      "name_index": 375912,
+      "statement_sha256": "800ba7167fd96d25d1cc2233738f12ac3424440f1263160d6fc38c024155174e",
+      "type_index": 7669165
+    },
+    "IPSR2B1.conjugate_generator": {
+      "kind": "thm",
+      "name_index": 375913,
+      "statement_sha256": "553e550188cb4235145c86c3a68312a1852e31cfb508d3b51ea54a4b0c5f0191",
+      "type_index": 7669191
+    },
+    "IPSR2B1.conjugate_mem_generated": {
+      "kind": "thm",
+      "name_index": 375915,
+      "statement_sha256": "4bb754e8694440099a9650e7ff43c71d996e3998948055890e604d519774afb5",
+      "type_index": 7669370
+    },
+    "IPSR2B1.conjugate_mul": {
+      "kind": "thm",
+      "name_index": 375914,
+      "statement_sha256": "c31d29d91a80c014374e3c76423b81a4a3da3165e524de2e79f4db83f2b396d9",
+      "type_index": 7669281
+    },
+    "IPSR2B1.grade_zero_eq_fixed": {
+      "kind": "thm",
+      "name_index": 375935,
+      "statement_sha256": "aa81afa8c61897810862a6f6bad11afaf08a03b43bcaebbb4261b6f9ad748206",
+      "type_index": 7670656
+    },
+    "IPSR2B1.homogeneous": {
+      "kind": "def",
+      "name_index": 375916,
+      "statement_sha256": "bd62bb64b9e0945ffbe83a2d3d574813f499da9d23923a6dfd3bcecd7c93903f",
+      "type_index": 7670520
+    },
+    "IPSR2B1.homogeneous_closed": {
+      "kind": "thm",
+      "name_index": 375936,
+      "statement_sha256": "b5a0fc7d5ca8a32aae5d69917f559907b0442de9ab6f553ae863ba10fc04d0e8",
+      "type_index": 7670763
+    },
+    "IPSR2B1.homogeneous_inter_zero": {
+      "kind": "thm",
+      "name_index": 375937,
+      "statement_sha256": "df0d5c5e881954f98672f806f3ec8c9dacbc38e846ee1616f3ff6ffe8e8f131b",
+      "type_index": 7670888
+    },
+    "IPSR2B1.homogeneous_mem": {
+      "kind": "thm",
+      "name_index": 375928,
+      "statement_sha256": "24afcc823f78b3c1faf4500427a424d637b291292529c31b4adfbb2aa5296b04",
+      "type_index": 7670575
+    },
+    "IPSR2B1.homogeneous_mul": {
+      "kind": "thm",
+      "name_index": 375938,
+      "statement_sha256": "beb986e3d1c30a453e1bf0e9aee508a463b2a53480d64d066d2117fac5c8d8f1",
+      "type_index": 7671130
+    },
+    "IPSR2B1.homogeneous_mul_mod": {
+      "kind": "thm",
+      "name_index": 375940,
+      "statement_sha256": "f52b2192df94ed3144de787b4cd3ee5170fe4486252da2f3aa04bc13add95030",
+      "type_index": 7671478
+    },
+    "IPSR2B1.homogeneous_nonzero": {
+      "kind": "thm",
+      "name_index": 375941,
+      "statement_sha256": "243ca45774608f55cf937a38bc3b33a22a77044cca83dc84c8ed2f8319020ccb",
+      "type_index": 7672029
+    },
+    "IPSR2B1.phase_mod": {
+      "kind": "thm",
+      "name_index": 375939,
+      "statement_sha256": "e255087668fd2240fd3a73046ecf528716e5a1ccbfe6ec37fab5fcea6b425a22",
+      "type_index": 7671324
+    },
+    "IPSR2B1.positive_power_homogeneous": {
+      "kind": "thm",
+      "name_index": 375955,
+      "statement_sha256": "4c5f7915688f8d7d84e5917064ad1e9f37cb58b659fcdf0fbe1593a2ff284da1",
+      "type_index": 7671989
+    },
+    "IPSR2B2A.alpha": {
+      "kind": "def",
+      "name_index": 375958,
+      "statement_sha256": "3c1d890a50391278668b5c7ddc1cc6d6980169d1f24f87c3dbfe010c699be257",
+      "type_index": 7672535
+    },
+    "IPSR2B2A.alpha_periodic": {
+      "kind": "thm",
+      "name_index": 375968,
+      "statement_sha256": "9a42883045ff9e56e67c00ea54e4f05e3e2157fa5f7412796515f4348d40359e",
+      "type_index": 7673068
+    },
+    "IPSR2B2A.alpha_pow": {
+      "kind": "thm",
+      "name_index": 375967,
+      "statement_sha256": "10efbd709fd9396a13aa952e8b9491d28d9377ade433c71ea43d3b0559ac82d4",
+      "type_index": 7672619
+    },
+    "IPSR2B2A.alpha_pow_eigen": {
+      "kind": "thm",
+      "name_index": 375969,
+      "statement_sha256": "d343f5b8244488a834b7b0ca2183a50d1668fe49509f7721b822e529d3db6310",
+      "type_index": 7673246
+    },
+    "IPSR2B2A.alpha_pow_mem": {
+      "kind": "thm",
+      "name_index": 375970,
+      "statement_sha256": "b4278a75475a4e553a8b6ef7b3b51a86859ff157a763197fd9c4f50610f8ca69",
+      "type_index": 7673520
+    },
+    "IPSR2B2A.homogeneous_decomposition": {
+      "kind": "thm",
+      "name_index": 376245,
+      "statement_sha256": "9a31b501b0b3ec323aa2441bced516114a2ef66314b80b387730eb496e7c9d60",
+      "type_index": 7687556
+    },
+    "IPSR2B2A.homogeneous_eigen": {
+      "kind": "thm",
+      "name_index": 376239,
+      "statement_sha256": "9feb10c75e2d8f6eb221834ef98f031bc431d549769d5d52a77b239ad48f9323",
+      "type_index": 7687116
+    },
+    "IPSR2B2A.projection": {
+      "kind": "def",
+      "name_index": 375973,
+      "statement_sha256": "79cbe719aba18d86b866925d49202a0e34b1090e5f8202c60a7bf8cc0b0c4b73",
+      "type_index": 7673673
+    },
+    "IPSR2B2A.projectionLinear": {
+      "kind": "def",
+      "name_index": 376230,
+      "statement_sha256": "31b4553b69bf0d52aba59aefe656d5301a5227ab50b87a4ee37485db345b21f5",
+      "type_index": 7685667
+    },
+    "IPSR2B2A.projectionLinear_apply": {
+      "kind": "thm",
+      "name_index": 376251,
+      "statement_sha256": "260be1a025e9d928c07aa6b3a1584b22b832d8abeee6d591cb83ff8640bcd34d",
+      "type_index": 7687662
+    },
+    "IPSR2B2A.projection_eigen": {
+      "kind": "thm",
+      "name_index": 376214,
+      "statement_sha256": "8cb011892fd5087fed7ddd6b9a54f986b61d5391ac9d4fbd2d0e22a40d4e4811",
+      "type_index": 7683517
+    },
+    "IPSR2B2A.projection_mem": {
+      "kind": "thm",
+      "name_index": 376215,
+      "statement_sha256": "a72a50d31d4843f13771a6bd4dc409428d807ccaf228769f1b3f86b629c3851a",
+      "type_index": 7683893
+    },
+    "IPSR2B2A.projection_on_eigen": {
+      "kind": "thm",
+      "name_index": 376237,
+      "statement_sha256": "06e7006a9861061512c8800ab94050f837fe5331cc9453ab3c83ba72f6a0eea7",
+      "type_index": 7685814
+    },
+    "IPSR2B2A.projection_recovers_component": {
+      "kind": "thm",
+      "name_index": 376240,
+      "statement_sha256": "f0a272dc33422129ab721b67999961489b4888302f7d3e98202da325cc15050f",
+      "type_index": 7687255
+    },
+    "IPSR2B2A.projection_sum": {
+      "kind": "thm",
+      "name_index": 376221,
+      "statement_sha256": "c85ff90b27837bd54aecae78c9aab9b0171d719d6f9166208f1809b1a7f91df7",
+      "type_index": 7684520
+    },
+    "IPSR2B2A.raw": {
+      "kind": "def",
+      "name_index": 375971,
+      "statement_sha256": "d3e05c905f97a2b07409e6587a4c223899cbf5284aeff04d551c4efa845080b7",
+      "type_index": 7673625
+    },
+    "IPSR2B2A.raw_eigen": {
+      "kind": "thm",
+      "name_index": 376213,
+      "statement_sha256": "84d688b913620d646b495c23fbadf5c024a8d6d5fcbaee77db6d7f6aeb0b0dfc",
+      "type_index": 7682873
+    },
+    "IPSR2B2A.raw_sum": {
+      "kind": "thm",
+      "name_index": 376223,
+      "statement_sha256": "f0bfde8908dc111bbb51e799693ba625810d381e9ad63ff2199b54b5d4a2812b",
+      "type_index": 7684194
+    },
+    "IPSR2B2B.fixed_eq_generated_power": {
+      "kind": "thm",
+      "name_index": 376253,
+      "statement_sha256": "5c19c019813177b5744e5d486e477f7aedd522820458d5f931528f7a06379b4a",
+      "type_index": 7690672
+    },
+    "IPSR2B2B.generated_eq_powerClosure": {
+      "kind": "thm",
+      "name_index": 376318,
+      "statement_sha256": "8fe2fa6ca88c38eafa59defe155b199eb9428ecf4a1890651401c0f113d75156",
+      "type_index": 7688873
+    },
+    "IPSR2B2B.gradeSpan": {
+      "kind": "def",
+      "name_index": 376261,
+      "statement_sha256": "4c39aa43aa9e0662521e0f44d785ee45fee5560afe941c72e75948e920564359",
+      "type_index": 7687700
+    },
+    "IPSR2B2B.gradeSpanClosure_le_homogeneous": {
+      "kind": "thm",
+      "name_index": 376345,
+      "statement_sha256": "1a492607844ef1e1249f85d56b074c84e3fcd8e2655dd84523c6d6cf5112bdb4",
+      "type_index": 7689496
+    },
+    "IPSR2B2B.gradeZeroClosure_le_powerAlgebra": {
+      "kind": "thm",
+      "name_index": 376360,
+      "statement_sha256": "d8cbf0b727e3a520bb71b24c56735436c2f0303a834e3fa9b2cb565958e781e7",
+      "type_index": 7690397
+    },
+    "IPSR2B2B.homogeneous_eq_gradeSpanClosure": {
+      "kind": "thm",
+      "name_index": 376359,
+      "statement_sha256": "1d54f5cda209fb70ebdeaa7962fdc689c3f1d226903614769464d19863dfb8d8",
+      "type_index": 7689711
+    },
+    "IPSR2B2B.leftMul": {
+      "kind": "def",
+      "name_index": 376298,
+      "statement_sha256": "74cbbb97003e2c74946af1c3b18876eed97f781bd1ed6b41415d875670d78824",
+      "type_index": 7672534
+    },
+    "IPSR2B2B.powerAlgebra": {
+      "kind": "def",
+      "name_index": 376276,
+      "statement_sha256": "0ad403b95fe44c05593541bb0c2ba70106c8477d95970e8b7433d32e5c2cad15",
+      "type_index": 7620616
+    },
+    "IPSR2B2B.powerSpan": {
+      "kind": "def",
+      "name_index": 376255,
+      "statement_sha256": "b5876a2dfe7d32d8050011bb8cd67a99f793f903fa08233d25b940b0064568ae",
+      "type_index": 7687734
+    },
+    "IPSR2B2B.powerSpan_mul": {
+      "kind": "thm",
+      "name_index": 376292,
+      "statement_sha256": "22924cb4297dd9216b267014f0c373982f563914e9c3da3cf4224049c834236d",
+      "type_index": 7688521
+    },
+    "IPSR2B2B.projection_continuous": {
+      "kind": "thm",
+      "name_index": 376270,
+      "statement_sha256": "8c51e1b6866c0d9d2dddad49b833800c0301b46925311b87c4f0bf5ed9484467",
+      "type_index": 7687892
+    },
+    "IPSR2B2B.projection_mem_gradeSpanClosure": {
+      "kind": "thm",
+      "name_index": 376331,
+      "statement_sha256": "420a9cfc88ef56b7c19eaf6d1d156a018ed97732f3baa1ee4f0b25dc68cc3978",
+      "type_index": 7689138
+    },
+    "IPSR2B2B.projection_power": {
+      "kind": "thm",
+      "name_index": 376262,
+      "statement_sha256": "6c37abc698c63d4c46fb7a5a0eee3e39c194c4f6ef10e1b792a97b609837a356",
+      "type_index": 7687814
+    },
+    "IPSR2B2B.rightMul": {
+      "kind": "def",
+      "name_index": 376301,
+      "statement_sha256": "a281e395155345b7720332f08b30ecf89553f6bab5f8289c415094fc761ce7b7",
+      "type_index": 7672534
+    },
+    "IPSR2C1.Combined": {
+      "kind": "types",
+      "name_index": 376384,
+      "statement_sha256": "603b56fdee045b365489ed90e3685d0576312314b1c19ad204a6accef09fd4d5",
+      "type_index": 7690796
+    },
+    "IPSR2C1.exists_combined": {
+      "kind": "thm",
+      "name_index": 376430,
+      "statement_sha256": "1b7cf1606df897733ebccba0584c13c59328575bd1aa6fca64412b4c87f75530",
+      "type_index": 7692162
+    },
+    "IPSR2C1.finite_inverse": {
+      "kind": "thm",
+      "name_index": 376423,
+      "statement_sha256": "6966911eaec2098a5b2b2995c5a1fc7e3a67a737a0e037caffdcb7b8b2041e4d",
+      "type_index": 7691913
+    },
+    "IPSR2C2.alpha_pow_contract": {
+      "kind": "thm",
+      "name_index": 376463,
+      "statement_sha256": "949637c067abf6e8bd947cad99ee9f6ebc59ae340df7f8910d2645ed90ef0c57",
+      "type_index": 7692980
+    },
+    "IPSR2C2.decomposition_norm_bounds": {
+      "kind": "thm",
+      "name_index": 376476,
+      "statement_sha256": "705854aaefb146ad358849c98a24233705c2ba19e1ce43b2c3b1d729f5c6f861",
+      "type_index": 7693961
+    },
+    "IPSR2C2.exists_combined_every_order": {
+      "kind": "thm",
+      "name_index": 376493,
+      "statement_sha256": "170660a7489476ea3d58c08b70d0dd7d97c629db59fb91a748fa2c9496e148bd",
+      "type_index": 7694461
+    },
+    "IPSR2C2.exists_primitive_spec": {
+      "kind": "thm",
+      "name_index": 376482,
+      "statement_sha256": "37b78faf630d30d036d9650d9de68ca58cfb8e0ef18a35dbd15897a4ee3b1a9a",
+      "type_index": 7694092
+    },
+    "IPSR2C2.inverse_isometric": {
+      "kind": "thm",
+      "name_index": 376462,
+      "statement_sha256": "0c6462b28565dff278920ade4c688c64978133c10db00558967e31f02b34c561",
+      "type_index": 7692922
+    },
+    "IPSR2C2.power_isometric": {
+      "kind": "thm",
+      "name_index": 376461,
+      "statement_sha256": "f25fe0b2965801bc448fa3bf7bd05db20dfb83b0764f59f54de8c14d23a6aa48",
+      "type_index": 7692787
+    },
+    "IPSR2C2.projectionCLM": {
+      "kind": "def",
+      "name_index": 376500,
+      "statement_sha256": "cd33080f083aea06282c29964b61c38b95ab05c8b34131a1e75d62e80e8cd34c",
+      "type_index": 7695068
+    },
+    "IPSR2C2.projection_contract": {
+      "kind": "thm",
+      "name_index": 376464,
+      "statement_sha256": "cdbad72534b4c49ffe08e8d0dbd04e62b50483cc380cc0d4086b2b505fd4531c",
+      "type_index": 7693157
+    },
+    "IPSR2C2.projection_norm_one": {
+      "kind": "thm",
+      "name_index": 376508,
+      "statement_sha256": "ef46d4a3b98fe587f4e7cda8632d0e4a36f0914d5fe5724c1bd0e372a0fac5c1",
+      "type_index": 7695144
+    },
+    "IPSR2C2.projection_sharp_generated": {
+      "kind": "thm",
+      "name_index": 376486,
+      "statement_sha256": "5a65ec6d2670a1a45d04dc6e8bff13f73d93f04428e458c5a7a37a5d68522b43",
+      "type_index": 7694260
+    },
+    "IPSV8Algebra.continuum_invariant_family": {
+      "kind": "thm",
+      "name_index": 376516,
+      "statement_sha256": "980468535a394be4d92baeb3d36a7303e5cb02348878960ba29c175a3b1a7ecb",
+      "type_index": 7695970
+    },
+    "IPSV8Algebra.fixed_not_ideal_witness": {
+      "kind": "thm",
+      "name_index": 376542,
+      "statement_sha256": "7ca663825bcc3f40ddc76ca1ceac4b4742d737bec7fe1fda0387e09e94b1d58f",
+      "type_index": 7697121
+    },
+    "IPSV8Collective.collective_norm_bound_iff": {
+      "kind": "thm",
+      "name_index": 376560,
+      "statement_sha256": "6195868d734e1a695b326665b2c1b13f52418475d2f7783e7283d8b2eb6b473d",
+      "type_index": 7698298
+    },
+    "IPSV8Collective.orthogonal_sum_norm_sq": {
+      "kind": "thm",
+      "name_index": 376558,
+      "statement_sha256": "43f10809b33f5cc893422b3fb26cbc7ab91691ebc3c3e1cec6ef40d38499b9dc",
+      "type_index": 7697823
+    },
+    "IPSV8Collective.sectorRestriction": {
+      "kind": "def",
+      "name_index": 376546,
+      "statement_sha256": "ec02b97dc976a28f3a16923d9447e5489c83ef53337843e8539073ee8fc70d06",
+      "type_index": 7697601
+    },
+    "IPSV8Collective.sectorRestriction_contract": {
+      "kind": "thm",
+      "name_index": 376556,
+      "statement_sha256": "3e19c116c8c73713b917d84c787480fa24e023660e9592a5c09acdf2ae681dc4",
+      "type_index": 7697677
+    },
+    "IPSV8Square.exists_square_reducing_pair": {
+      "kind": "thm",
+      "name_index": 376750,
+      "statement_sha256": "206776cfca416f74554c1591784e2c0cdb5ce221fd71bb58e528c01e641381d7",
+      "type_index": 7701668
+    },
+    "IPSV8Square.squareSpec": {
+      "kind": "def",
+      "name_index": 376575,
+      "statement_sha256": "801b5d261e18f658694d18203e441972edbb37a797779262a528f7c1ddf9912d",
+      "type_index": 6765494
+    },
+    "IPSV8Square.squareSpec_primitive": {
+      "kind": "thm",
+      "name_index": 376579,
+      "statement_sha256": "32547119a8fcc94889b4b01af6b4de2e5ca3a8b7b2d3c158498518d7dd4d64a8",
+      "type_index": 7701395
+    },
+    "IspMinimal.exists_multipliers_graded": {
+      "kind": "thm",
+      "name_index": 218619,
+      "statement_sha256": "070209519356ef1669c9f29ce6ea647fa8173dd85ccbd4b2a125101a27b6ddf9",
+      "type_index": 6591644
+    }
+  }
+}

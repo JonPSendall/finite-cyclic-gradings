@@ -1,0 +1,38 @@
+'IPSV8Square.squareSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IPSV8Square.squareSpec_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IPSV8Square.exists_square_reducing_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+IPSV8Square.exists_square_reducing_pair :
+  ∃ T U,
+    T ≠ 0 ∧
+      ‖T‖ ≤ 1 ∧
+        spectralRadius ℂ T = 0 ∧
+          InvTrivial T ∧
+            U ^ 2 = 1 ∧
+              (∀ (x : ℓ2), ‖U x‖ = ‖x‖) ∧
+                (∀ (x : ℓ2), U (T x) = -1 • T (U x)) ∧
+                  (∀ (x : ℓ2), ∃ a b, a ∈ sector U 1 ∧ b ∈ sector U (-1) ∧ a + b = x) ∧
+                    (∀ (x y : ℓ2), x ∈ sector U 1 → y ∈ sector U (-1) → ⟪x, y⟫_ℂ = 0) ∧
+                      ∀ (z : ℂ),
+                        z = 1 ∨ z = -1 →
+                          IsClosed ↑(sector U z) ∧
+                            ¬FiniteDimensional ℂ ↥(sector U z) ∧
+                              (∀ x ∈ sector U z, (T ^ 2) x ∈ sector U z) ∧
+                                ∀ M ≤ sector U z, IsClosed ↑M → (∀ x ∈ M, (T ^ 2) x ∈ M) → M = ⊥ ∨ M = sector U z
+      192.25 real         5.32 user        28.61 sys
+          1787723776  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              382190  page reclaims
+             1404723  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               71482  voluntary context switches
+             1527440  involuntary context switches
+          6358910910  instructions retired
+          4118825916  cycles elapsed
+           139912160  peak memory footprint

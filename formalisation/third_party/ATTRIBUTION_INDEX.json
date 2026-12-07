@@ -1,0 +1,148 @@
+[
+  {
+    "name": "lean4",
+    "repository": "https://github.com/leanprover/lean4",
+    "revision": "5045d0056413266e57c625dcd7c365b10e377c52",
+    "primary_licence": "Apache-2.0",
+    "verified_root_licence_blobs": {
+      "LICENSE": "813da297567374691eaae7a88739dbbefd2afdfd",
+      "LICENSES": "37427171b06efa9b2d05065de853f2bf93d63df0"
+    },
+    "retained_licence_files": [
+      ".github/workflows/copyright-header.yml",
+      "LICENSE",
+      "LICENSES"
+    ],
+    "lean_files_with_notice_candidates": 2602,
+    "source_notice_inventory": "third_party/lean4/SOURCE_NOTICES.json"
+  },
+  {
+    "name": "mathlib",
+    "repository": "https://github.com/leanprover-community/mathlib4",
+    "revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "primary_licence": "Apache-2.0",
+    "verified_root_licence_blobs": {
+      "LICENSE": "8dada3edaf50dbc082c9a125058f25def75e625a"
+    },
+    "retained_licence_files": [
+      ".vscode/copyright.code-snippets",
+      "LICENSE"
+    ],
+    "lean_files_with_notice_candidates": 8631,
+    "source_notice_inventory": "third_party/mathlib/SOURCE_NOTICES.json"
+  },
+  {
+    "name": "plausible",
+    "repository": "https://github.com/leanprover-community/plausible",
+    "revision": "118aa17ee84656b8bd727fef7c458ee8c833385c",
+    "primary_licence": "Apache-2.0",
+    "verified_root_licence_blobs": {
+      "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    "retained_licence_files": [
+      "LICENSE"
+    ],
+    "lean_files_with_notice_candidates": 16,
+    "source_notice_inventory": "third_party/plausible/SOURCE_NOTICES.json"
+  },
+  {
+    "name": "LeanSearchClient",
+    "repository": "https://github.com/leanprover-community/LeanSearchClient",
+    "revision": "ddf04cf3949fa556442341e87d47f9f6e6074707",
+    "primary_licence": "Apache-2.0",
+    "verified_root_licence_blobs": {
+      "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    "retained_licence_files": [
+      "LICENSE"
+    ],
+    "lean_files_with_notice_candidates": 2,
+    "source_notice_inventory": "third_party/LeanSearchClient/SOURCE_NOTICES.json"
+  },
+  {
+    "name": "importGraph",
+    "repository": "https://github.com/leanprover-community/import-graph",
+    "revision": "e928b72544873815af278d38681b31c0293588e3",
+    "primary_licence": "Apache-2.0",
+    "verified_root_licence_blobs": {
+      "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    "retained_licence_files": [
+      "LICENSE",
+      "html-template/LICENSE_source"
+    ],
+    "lean_files_with_notice_candidates": 30,
+    "source_notice_inventory": "third_party/importGraph/SOURCE_NOTICES.json"
+  },
+  {
+    "name": "proofwidgets",
+    "repository": "https://github.com/leanprover-community/ProofWidgets4",
+    "revision": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5",
+    "primary_licence": "Apache-2.0",
+    "verified_root_licence_blobs": {
+      "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    "retained_licence_files": [
+      "LICENSE"
+    ],
+    "lean_files_with_notice_candidates": 9,
+    "source_notice_inventory": "third_party/proofwidgets/SOURCE_NOTICES.json"
+  },
+  {
+    "name": "aesop",
+    "repository": "https://github.com/leanprover-community/aesop",
+    "revision": "355695d523e41d0554926416cba2a2b3544fbbc9",
+    "primary_licence": "Apache-2.0",
+    "verified_root_licence_blobs": {
+      "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    "retained_licence_files": [
+      "LICENSE"
+    ],
+    "lean_files_with_notice_candidates": 231,
+    "source_notice_inventory": "third_party/aesop/SOURCE_NOTICES.json"
+  },
+  {
+    "name": "Qq",
+    "repository": "https://github.com/leanprover-community/quote4",
+    "revision": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259",
+    "primary_licence": "Apache-2.0",
+    "verified_root_licence_blobs": {
+      "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    "retained_licence_files": [
+      "LICENSE"
+    ],
+    "lean_files_with_notice_candidates": 1,
+    "source_notice_inventory": "third_party/Qq/SOURCE_NOTICES.json"
+  },
+  {
+    "name": "batteries",
+    "repository": "https://github.com/leanprover-community/batteries",
+    "revision": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
+    "primary_licence": "Apache-2.0",
+    "verified_root_licence_blobs": {
+      "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    "retained_licence_files": [
+      ".vscode/copyright.code-snippets",
+      "LICENSE"
+    ],
+    "lean_files_with_notice_candidates": 159,
+    "source_notice_inventory": "third_party/batteries/SOURCE_NOTICES.json"
+  },
+  {
+    "name": "Cli",
+    "repository": "https://github.com/leanprover/lean4-cli",
+    "revision": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204",
+    "primary_licence": "MIT",
+    "verified_root_licence_blobs": {
+      "LICENSE": "98b19b60b19889fb74443ff5fe2cf36babf017f9"
+    },
+    "retained_licence_files": [
+      "LICENSE"
+    ],
+    "lean_files_with_notice_candidates": 0,
+    "source_notice_inventory": "third_party/Cli/SOURCE_NOTICES.json"
+  }
+]

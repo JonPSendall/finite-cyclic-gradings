@@ -1,0 +1,7 @@
+{
+  "acceptance": "PASS",
+  "baseline_targets": 327,
+  "matches": 327,
+  "mismatches": [],
+  "scope": "Bound-variable-name-insensitive declaration types"
+}

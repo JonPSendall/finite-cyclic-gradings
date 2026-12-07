@@ -1,0 +1,24 @@
+'IPSV8Collective.orthogonal_sum_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IPSV8Collective.sectorRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IPSV8Collective.sectorRestriction_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IPSV8Collective.collective_norm_bound_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+IPSV8Collective.collective_norm_bound_iff (c : GradeSpec) (T U V a : Op) (h : Combined c T U V) (ha : a ∈ fixed T U)
+  (C : ℝ) (hC : 0 ≤ C) : ‖a‖ ≤ C ↔ ∀ j < c.m, ‖IPSV8Collective.sectorRestriction c T U V a h ha j‖ ≤ C
+      181.39 real         5.91 user        28.69 sys
+          1710948352  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              376255  page reclaims
+             1406616  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               71400  voluntary context switches
+             1519930  involuntary context switches
+          6046650774  instructions retired
+          3401158728  cycles elapsed
+           139682784  peak memory footprint

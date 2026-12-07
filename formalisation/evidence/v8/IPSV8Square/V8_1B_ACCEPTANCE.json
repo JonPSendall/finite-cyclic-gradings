@@ -1,0 +1,37 @@
+{
+  "stage": "V8.1b",
+  "completed_utc": "2026-12-07T03:09:39.209685+00:00",
+  "previous_execution": "V8.1a FAIL retained",
+  "lean_exit_code": 0,
+  "baseline_objects_unchanged": true,
+  "theorem_statement_unchanged": true,
+  "expected_declarations": [
+    "IPSV8Square.exists_square_reducing_pair",
+    "IPSV8Square.squareSpec",
+    "IPSV8Square.squareSpec_primitive"
+  ],
+  "audited_declarations": {
+    "IPSV8Square.squareSpec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IPSV8Square.squareSpec_primitive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IPSV8Square.exists_square_reducing_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "duplicate_audit_records": [],
+  "unexpected_axioms": [],
+  "new_object_present": true,
+  "source_sha256": "844b0acf61d5cec3b7bb74206823a3af1f0b08b8c0aa594901e26cc42e0d346d",
+  "object_sha256": "2012dc94f1c0d1710e32694465a9f4a56ca7b4604759722d6377f636663ee5c6",
+  "independent_kernel_acceptance": "PENDING",
+  "acceptance": "PASS"
+}

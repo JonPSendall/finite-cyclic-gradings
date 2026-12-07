@@ -1,0 +1,695 @@
+{
+  "Aesop/BaseM.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Builder.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Builder/Apply.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Builder/Basic.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Builder/Cases.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Builder/Constructors.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Builder/Default.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Builder/Forward.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Builder/NormSimp.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Builder/Tactic.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Builder/Unfold.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/BuiltinRules.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/BuiltinRules/ApplyHyps.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/BuiltinRules/Assumption.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/BuiltinRules/DestructProducts.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/BuiltinRules/Ext.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/BuiltinRules/Intros.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg, Kyle Miller\n-/"
+  ],
+  "Aesop/BuiltinRules/Rfl.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/BuiltinRules/Split.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Sebastian Ullrich, Jannis Limperg\n-/"
+  ],
+  "Aesop/BuiltinRules/Subst.lean": [
+    "/-\nCopyright (c) 2022--2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Check.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Constants.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/EMap.lean": [
+    "/-\nCopyright (c) 2025 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/ElabM.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Exception.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Forward/LevelIndex.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Forward/Match.lean": [
+    "/-\nCopyright (c) 2024 Xavier Généreux. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Xavier Généreux, Jannis Limperg\n-/"
+  ],
+  "Aesop/Forward/PremiseIndex.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Forward/RuleInfo.lean": [
+    "/-\nCopyright (c) 2024 Xavier Généreux. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Xavier Généreux, Jannis Limperg\n-/"
+  ],
+  "Aesop/Forward/SlotIndex.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Forward/State.lean": [
+    "/-\nCopyright (c) 2024 Xavier Généreux. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Xavier Généreux, Jannis Limperg\n-/"
+  ],
+  "Aesop/Forward/State/ApplyGoalDiff.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Forward/State/Initial.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Forward/State/UpdateGoal.lean": [
+    "/-\nCopyright (c) 2025 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Forward/Substitution.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Frontend/Attribute.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Frontend/Basic.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Frontend/Command.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Frontend/Extension.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Frontend/Extension/Init.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Frontend/RuleExpr.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Frontend/Saturate.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Frontend/Tactic.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Index.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Index/Basic.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Index/DiscrKeyConfig.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Index/DiscrTreeConfig.lean": [
+    "/-\nCopyright (c) 2021-2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Index/Forward.lean": [
+    "/-\nCopyright (c) 2024 Xavier Généreux. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Xavier Généreux, Jannis Limperg\n-/"
+  ],
+  "Aesop/Index/RulePattern.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Main.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Nanos.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Options.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Options/Internal.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Percent.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg, Asta Halkjær From\n-/"
+  ],
+  "Aesop/Rule.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg, Asta Halkjær From\n-/"
+  ],
+  "Aesop/Rule/Basic.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Rule/Forward.lean": [
+    "/-\nCopyright (c) 2024 Xavier Généreux. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Xavier Généreux, Jannis Limperg\n-/"
+  ],
+  "Aesop/Rule/Name.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/RulePattern.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/RulePattern/Cache.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/RuleSet.lean": [
+    "/-\nCopyright (c) 2021-2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/RuleSet/Filter.lean": [
+    "/-\nCopyright (c) 2021-2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/RuleSet/Member.lean": [
+    "/-\nCopyright (c) 2021-2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/RuleSet/Name.lean": [
+    "/-\nCopyright (c) 2021-2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/RuleTac.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/RuleTac/Apply.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/RuleTac/Basic.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/RuleTac/Cases.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/RuleTac/ElabRuleTerm.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/RuleTac/FVarIdSubst.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/RuleTac/Forward.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/RuleTac/Forward/Basic.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/RuleTac/GoalDiff.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/RuleTac/Preprocess.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/RuleTac/Tactic.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg, Kaiyu Yang\n-/"
+  ],
+  "Aesop/Saturate.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Script/Check.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Script/Main.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Script/OptimizeSyntax.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Script/ScriptM.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Script/SpecificTactics.lean": [
+    "/-\nCopyright (c) 2022--2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Script/Step.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Script/StructureDynamic.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Script/Tactic.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Script/TacticState.lean": [
+    "/-\nCopyright (c) 2022--2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Script/UScript.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Script/UScriptToSScript.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Script/Util.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Search/ExpandSafePrefix.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Search/Expansion.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Search/Expansion/Basic.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Search/Expansion/Norm.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Search/Expansion/Simp.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Search/Main.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Search/Queue.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Search/Queue/Class.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Search/RuleSelection.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Search/SearchM.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Stats/Basic.lean": [
+    "/-\nCopyright (c) 2022-2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Stats/Extension.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Stats/File.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Stats/Report.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Tracing.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Tree.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Tree/AddRapp.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Tree/Check.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Tree/Data.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg, Asta Halkjær From\n-/"
+  ],
+  "Aesop/Tree/Data/ForwardRuleMatches.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Tree/ExtractProof.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Tree/ExtractScript.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Tree/Free.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Tree/RunMetaM.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Tree/State.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Tree/Stats.lean": [
+    "/-\nCopyright (c) 2025 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Tree/Traversal.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Tree/TreeM.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Tree/UnsafeQueue.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Util/Basic.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg, Asta Halkjær From\n-/"
+  ],
+  "Aesop/Util/EqualUpToIds.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Util/Tactic.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Util/Tactic/Ext.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Util/Tactic/Unfold.lean": [
+    "/-\nCopyright (c) 2022--2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Util/Unfold.lean": [
+    "/-\nCopyright (c) 2022--2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Util/UnionFind.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Aesop/Util/UnorderedArraySet.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/10.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Asta H. From, Jannis Limperg\n-/"
+  ],
+  "AesopTest/12.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/13.lean": [
+    "/-\nCopyright (c) 2022 Asta H. From. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Asta H. From, Jannis Limperg\n-/"
+  ],
+  "AesopTest/13_2.lean": [
+    "/-\nCopyright (c) 2022 Asta H. From. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Asta H. From, Jannis Limperg\n-/"
+  ],
+  "AesopTest/18.lean": [
+    "/-\nCopyright (c) 2022 Asta H. From. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Asta H. From, Jannis Limperg\n-/"
+  ],
+  "AesopTest/2.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/20.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Asta H. From, Jannis Limperg\n-/"
+  ],
+  "AesopTest/203.lean": [
+    "/-\nCopyright (c) 2025 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/205.lean": [
+    "/-\nCopyright (c) 2025 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/207.lean": [
+    "/-\nCopyright (c) 2025 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/23.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/26.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Asta H. From, Jannis Limperg\n-/"
+  ],
+  "AesopTest/27.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Asta H. From, Jannis Limperg\n-/"
+  ],
+  "AesopTest/284.lean": [
+    "/-\nCopyright (c) 2025 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Artie Khovanov, Jannis Limperg\n-/"
+  ],
+  "AesopTest/43.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/AddRulesCommand.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Aesop.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/AllWeaken.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg, Asta H. From\n-/"
+  ],
+  "AesopTest/ApplyHypsTransparency.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/ApplyTransparency.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/AssumptionTransparency.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/AuxDecl.lean": [
+    "/-\nCopyright (c) 2025 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/BigStep.lean": [
+    "/-\nCopyright (c) 2024 Asei Inoue. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Asei Inoue, Jannis Limperg\n-/"
+  ],
+  "AesopTest/Cases.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/CasesScript.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/CasesTransparency.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Com.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/CompositeLocalRuleTerm.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/ConstructorEquations.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Constructors.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/CustomIndexing.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/CustomTactic.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/DefaultRuleSets.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/DefaultRuleSetsInit.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/DestructProducts.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/DestructProductsTransparency.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/DocLists.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/DroppedMVars.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jesse Vogel, Jannis Limperg\n-/"
+  ],
+  "AesopTest/ElabConfig.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/EnableUnfold.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/EqualUpToIds.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Erase.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/EraseSimp.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/EraseUnfold.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jireh Loreaux, Jannis Limperg\n-/"
+  ],
+  "AesopTest/Ext.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/ExtScript.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Filter.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Sebastian Ullrich, Jannis Limperg\n-/"
+  ],
+  "AesopTest/Forward.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/ForwardConstant.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/ForwardRedundantHypsWithMVars.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Son Ho, Jannis Limperg\n-/"
+  ],
+  "AesopTest/ForwardStatelessInstances.lean": [
+    "/-\nCopyright (c) 2025 Xavier Généreux. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Xavier Généreux, Jannis Limperg\n-/"
+  ],
+  "AesopTest/ForwardTransparency.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/ForwardUnknownFVar.lean": [
+    "/-\nCopyright (c) 2025 Xavier Généreux. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Xavier Généreux, Jannis Limperg\n-/"
+  ],
+  "AesopTest/GlobalRuleIdentErrorChecking.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/IncompleteScript.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Indent.lean": [
+    "/-\nCopyright (c) 2025 Alex Best. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Alex Best, Jannis Limperg\n-/"
+  ],
+  "AesopTest/Intros.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/IntrosAllTransparency.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Jesse.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jesse Vogel, Jannis Limperg\n-/"
+  ],
+  "AesopTest/LegacyForward.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/List.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/LocalRuleSet.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/LocalTactic.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Logic.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/MVarsInInitialGoal.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Metas.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/NameResolution.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/NoImportClash.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/NoNormSimp.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/NoProgress.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Nonterminal.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/NormSimp.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Persistence0.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Persistence1.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Persistence2.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Persistence3.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/PostponeSafeRules.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/RecursiveUnfoldRule.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/RulePattern.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/RulePatternLooseBVar.lean": [
+    "/-\nCopyright (c) 2024 Son Ho. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Son Ho, Jannis Limperg\n-/"
+  ],
+  "AesopTest/RulePatternUniverseBug.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Son Ho, Jannis Limperg\n-/"
+  ],
+  "AesopTest/RuleSetNameHygiene0.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/RuleSetNameHygiene1.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/RuleSets0.lean": [
+    "/-\nCopyright (c) 2022-2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/RuleSets1.lean": [
+    "/-\nCopyright (c) 2022-2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Safe.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/SafeExtractionCopyIntroducedMVars.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/SafePrefixExpansionRappLimit.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/SaturatePerformance.lean": [
+    "/-\nCopyright (c) 2024 Son Ho. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Son Ho, Jannis Limperg\n-/"
+  ],
+  "AesopTest/ScriptWithOptions.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/SeqCalcProver.lean": [
+    "/-\nCopyright (c) 2022 Asta H. From. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Asta H. From\n-/"
+  ],
+  "AesopTest/SimpLetHypotheses.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Simprocs.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Split.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/SplitScript.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Stats.lean": [
+    "/-\nCopyright (c) 2025 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Strategy.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Subst.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/TacticConfig.lean": [
+    "/-\nCopyright (c) 2021 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Tauto.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: David Renshaw, Jannis Limperg\n-/"
+  ],
+  "AesopTest/TerminalError.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/TraceProof.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/TryThisIndentation.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/Unfold.lean": [
+    "/-\nCopyright (c) 2023 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/UnreachableTacticLinter.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "AesopTest/WarnApplyIff.lean": [
+    "/-\nCopyright (c) 2024 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ]
+}

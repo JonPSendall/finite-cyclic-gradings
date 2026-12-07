@@ -1,0 +1,30 @@
+{
+  "stage": "V8.2a",
+  "completed_utc": "2026-12-07T03:17:23.624114+00:00",
+  "lean_exit_code": 0,
+  "baseline_objects_unchanged": true,
+  "accepted_square_extension_unchanged": true,
+  "expected_declarations": [
+    "IPSV8Algebra.continuum_invariant_family",
+    "IPSV8Algebra.fixed_not_ideal_witness"
+  ],
+  "audited_declarations": {
+    "IPSV8Algebra.fixed_not_ideal_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IPSV8Algebra.continuum_invariant_family": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "duplicate_audit_records": [],
+  "unexpected_axioms": [],
+  "new_object_present": true,
+  "source_sha256": "0b8ea711a74bf7882e5cd10ba9fcc2b6a4af6349d2b11d81040b6a2457d1c139",
+  "object_sha256": "02933358f1db8745e2dd88286127571bc64c00d8d141ba49226ef5ed906b0f2f",
+  "independent_kernel_acceptance": "PENDING",
+  "acceptance": "PASS"
+}

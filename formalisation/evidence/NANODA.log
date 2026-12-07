@@ -1,0 +1,125 @@
+theorem IPSV8Algebra.continuum_invariant_family (c : IPSG2A.GradeSpec) (T U V : IPSR1A.Op)
+  (h : IPSR2C1.Combined c T U V)
+  (hp :
+    (forall (k : Nat),
+    LT.lt (OfNat.ofNat 0) k → LT.lt k (IPSG2A.GradeSpec.m c) → Ne (HPow.hPow («IPSG2A.GradeSpec.ω» c) k)
+      (OfNat.ofNat 1))) :
+  Exists
+    (fun (G : Complex → Submodule Complex IspMinimal.ℓ2) =>
+    And (Function.Injective G)
+      (forall (a : Complex),
+      And (IsClosed (SetLike.coe (G a)))
+        (And (Ne (G a) Bot.bot)
+          (And (Ne (G a) Top.top)
+            (forall (x : IspMinimal.ℓ2),
+            Membership.mem (G a) x → Membership.mem (G a)
+              (DFunLike.coe (HPow.hPow T (IPSG2A.GradeSpec.m c)) x)))))) :=
+  _
+
+theorem IPSV8Algebra.fixed_not_ideal_witness (c : IPSG2A.GradeSpec) (T U V : IPSR1A.Op) (h : IPSR2C1.Combined c T U V)
+  (hp :
+    (forall (k : Nat),
+    LT.lt (OfNat.ofNat 0) k → LT.lt k (IPSG2A.GradeSpec.m c) → Ne (HPow.hPow («IPSG2A.GradeSpec.ω» c) k)
+      (OfNat.ofNat 1))) :
+  And (Membership.mem (IPSR1A.generated T) T)
+    (And (Membership.mem (IPSR2A.fixed T U) (HPow.hPow T (IPSG2A.GradeSpec.m c)))
+      (And (Membership.mem (IPSR1A.generated T) (HMul.hMul T (HPow.hPow T (IPSG2A.GradeSpec.m c))))
+        (Not (Membership.mem (IPSR2A.fixed T U) (HMul.hMul T (HPow.hPow T (IPSG2A.GradeSpec.m c))))))) :=
+  _
+
+theorem IPSV8Collective.collective_norm_bound_iff (c : IPSG2A.GradeSpec) (T U V a : IPSR1A.Op)
+  (h : IPSR2C1.Combined c T U V) (ha : Membership.mem (IPSR2A.fixed T U) a) (C : Real) (hC : LE.le (OfNat.ofNat 0) C) :
+  Iff (LE.le (Norm.norm a) C)
+    (forall (j : Nat),
+    LT.lt j (IPSG2A.GradeSpec.m c) → LE.le (Norm.norm (IPSV8Collective.sectorRestriction c T U V a _ _ j)) C) :=
+  _
+
+theorem IPSV8Collective.orthogonal_sum_norm_sq (v : Nat → IspMinimal.ℓ2) (n : Nat)
+  (ho :
+    (forall (i j : Nat), LT.lt i n → LT.lt j n → Ne i j → Eq (Inner.inner Complex (v i) (v j)) (OfNat.ofNat 0))) :
+  Eq
+    (HPow.hPow
+      (Norm.norm
+        (Finset.sum (Finset.range n)
+          (fun (n._@.Init.Prelude.2408276647._hygCtx._hyg.91 : Nat) => v n._@.Init.Prelude.2408276647._hygCtx._hyg.91)))
+      (OfNat.ofNat 2)) (Finset.sum (Finset.range n) (fun (i : Nat) => HPow.hPow (Norm.norm (v i)) (OfNat.ofNat 2))) :=
+  _
+
+def IPSV8Collective.sectorRestriction (c : IPSG2A.GradeSpec) (T U V a : IPSR1A.Op) (h : IPSR2C1.Combined c T U V)
+  (ha : Membership.mem (IPSR2A.fixed T U) a) (j : Nat) :
+  ContinuousLinearMap (RingHom.id Complex)
+    (Subtype
+      (fun (x : IspMinimal.ℓ2) => Membership.mem (IPSG3A1.sector U (HPow.hPow («IPSG2A.GradeSpec.ω» c) j)) x))
+    (Subtype
+      (fun (x : IspMinimal.ℓ2) => Membership.mem (IPSG3A1.sector U (HPow.hPow («IPSG2A.GradeSpec.ω» c) j)) x)) :=
+  ContinuousLinearMap.codRestrict
+    (ContinuousLinearMap.domRestrict a (IPSG3A1.sector U (HPow.hPow («IPSG2A.GradeSpec.ω» c) j)))
+    (IPSG3A1.sector U (HPow.hPow («IPSG2A.GradeSpec.ω» c) j)) _
+
+theorem IPSV8Collective.sectorRestriction_contract (c : IPSG2A.GradeSpec) (T U V a : IPSR1A.Op)
+  (h : IPSR2C1.Combined c T U V) (ha : Membership.mem (IPSR2A.fixed T U) a) (j : Nat) :
+  LE.le (Norm.norm (IPSV8Collective.sectorRestriction c T U V a _ _ j)) (Norm.norm a) :=
+  _
+
+theorem IPSV8Square.exists_square_reducing_pair :
+  Exists
+    (fun (T : IPSR1A.Op) =>
+    Exists
+      (fun (U : IPSR1A.Op) =>
+      And (Ne T (OfNat.ofNat 0))
+        (And (LE.le (Norm.norm T) (OfNat.ofNat 1))
+          (And (Eq (spectralRadius Complex T) (OfNat.ofNat 0))
+            (And (IPSG3B1.InvTrivial T)
+              (And (Eq (HPow.hPow U (OfNat.ofNat 2)) (OfNat.ofNat 1))
+                (And (forall (x : IspMinimal.ℓ2), Eq (Norm.norm (DFunLike.coe U x)) (Norm.norm x))
+                  (And
+                    (forall (x : IspMinimal.ℓ2),
+                    Eq (DFunLike.coe U (DFunLike.coe T x))
+                      (HSMul.hSMul (Neg.neg (OfNat.ofNat 1)) (DFunLike.coe T (DFunLike.coe U x))))
+                    (And
+                      (forall (x : IspMinimal.ℓ2),
+                      Exists
+                        (fun (a : IspMinimal.ℓ2) =>
+                        Exists
+                          (fun (b : IspMinimal.ℓ2) =>
+                          And (Membership.mem (IPSG3A1.sector U (OfNat.ofNat 1)) a)
+                            (And (Membership.mem (IPSG3A1.sector U (Neg.neg (OfNat.ofNat 1))) b)
+                              (Eq (HAdd.hAdd a b) x)))))
+                      (And
+                        (forall (x y : IspMinimal.ℓ2),
+                        Membership.mem (IPSG3A1.sector U (OfNat.ofNat 1)) x → Membership.mem
+                            (IPSG3A1.sector U (Neg.neg (OfNat.ofNat 1))) y →
+                        Eq (Inner.inner Complex x y) (OfNat.ofNat 0))
+                        (forall (z : Complex),
+                        Or (Eq z (OfNat.ofNat 1)) (Eq z (Neg.neg (OfNat.ofNat 1))) → And
+                          (IsClosed (SetLike.coe (IPSG3A1.sector U z)))
+                          (And
+                            (Not
+                              (FiniteDimensional Complex
+                                (Subtype (fun (x : IspMinimal.ℓ2) => Membership.mem (IPSG3A1.sector U z) x))))
+                            (And
+                              (forall (x : IspMinimal.ℓ2),
+                              Membership.mem (IPSG3A1.sector U z) x → Membership.mem (IPSG3A1.sector U z)
+                                (DFunLike.coe (HPow.hPow T (OfNat.ofNat 2)) x))
+                              (forall (M : Submodule Complex IspMinimal.ℓ2),
+                              LE.le M (IPSG3A1.sector U z) → IsClosed (SetLike.coe M) → (forall (x :
+                                    IspMinimal.ℓ2),
+                                Membership.mem M x → Membership.mem M
+                                  (DFunLike.coe (HPow.hPow T (OfNat.ofNat 2)) x)) →
+                              Or (Eq M Bot.bot) (Eq M (IPSG3A1.sector U z)))))))))))))))) :=
+  _
+
+def IPSV8Square.squareSpec : IPSG2A.GradeSpec := IPSG2A.GradeSpec.mk (OfNat.ofNat 2) _ (Neg.neg (OfNat.ofNat 1)) _ _
+
+theorem IPSV8Square.squareSpec_primitive (k : Nat) (a._@._internal._hyg.0 : LT.lt (OfNat.ofNat 0) k)
+  (a._@._internal._hyg.0 : LT.lt k (IPSG2A.GradeSpec.m IPSV8Square.squareSpec)) :
+  Ne (HPow.hPow («IPSG2A.GradeSpec.ω» IPSV8Square.squareSpec) k) (OfNat.ofNat 1) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 60844 declarations with no errors

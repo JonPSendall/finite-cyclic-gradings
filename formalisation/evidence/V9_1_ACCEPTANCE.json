@@ -1,0 +1,38 @@
+{
+  "acceptance": "PASS",
+  "baseline_alpha_matches": 327,
+  "baseline_alpha_mismatches": 0,
+  "baseline_targets": 327,
+  "completed_utc": "2026-12-07T03:42:29.482344+00:00",
+  "declaration_kinds": {
+    "def": 47,
+    "thm": 284,
+    "types": 5
+  },
+  "export_bytes": 437294289,
+  "export_execution": {
+    "elapsed_seconds": 313.234,
+    "exit_code": 0,
+    "sampled_peak_rss_mib": 1.171875
+  },
+  "export_records": 8141035,
+  "export_sha256": "40e8c9e4eefa5bfdcef1acfb6e83189a29b5b8ef17abf846a91e9cb451902ed7",
+  "exported_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "independent_kernel_acceptance": "PASS",
+  "independently_checked_declarations": 60844,
+  "kernel_execution": {
+    "elapsed_seconds": 41.579,
+    "exit_code": 0,
+    "sampled_peak_rss_mib": 724.046875
+  },
+  "modules": 35,
+  "new_targets": 9,
+  "original_files_unchanged": true,
+  "stage": "V9.1",
+  "total_targets": 336,
+  "unexpected_axioms": 0
+}

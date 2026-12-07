@@ -1,0 +1,372 @@
+import IPSG1A
+import IPSG1B1
+import IPSG1B2
+import IPSG1C
+import IPSG2A
+import IPSG2B
+import IPSG2C
+import IPSG3A1
+import IPSG3A2
+import IPSG3B1
+import IPSG3B2A
+import IPSG3B2B
+import IPSG3C1
+import IPSG3C2A
+import IPSG3C2B
+import IPSQ1
+import IPSQ2
+import IPSQ3A
+import IPSQ3B
+import IPSQ4A
+import IPSQ4B
+import IPSQ5
+import IPSQ6
+import IPSR1A
+import IPSR1B1
+import IPSR1B2
+import IPSR2A
+import IPSR2B1
+import IPSR2B2A
+import IPSR2B2B
+import IPSR2C1
+import IPSR2C2
+import IPSV8Algebra
+import IPSV8Collective
+import IPSV8Square
+
+#print axioms IPSG1A.exists_padding
+#print axioms IPSG1B1.slotGrade
+#print axioms IPSG1B1.slotGrade_Vmap
+#print axioms IPSG1B1.slotGrade_apply
+#print axioms IPSG1B1.slotGrade_lift
+#print axioms IPSG1B1.slotGrade_norm
+#print axioms IPSG1B1.slotGrade_order
+#print axioms IPSG1B1.slotGrade_pow_apply
+#print axioms IPSG1B1.slotGrade_shift
+#print axioms IPSG1B1.slotGrade_sing_zero
+#print axioms IPSG1B1.slotGrade_yDiag
+#print axioms IPSG1B1.slotGrade_yOp
+#print axioms IPSG1B2.exists_S_graded
+#print axioms IPSG1B2.exists_chain_graded
+#print axioms IPSG1B2.grade_pow_apply
+#print axioms IPSG1B2.lift_sing
+#print axioms IPSG1C.lemma2_graded_witnessed
+#print axioms IPSG2A.GLevel
+#print axioms IPSG2A.GLink
+#print axioms IPSG2A.GradeSpec
+#print axioms IPSG2A.exists_next_graded
+#print axioms IPSG2A.gBase
+#print axioms IPSG2A.gLevelSeq
+#print axioms IPSG2A.gLinkSeq
+#print axioms IPSG2A.graded_link_inter
+#print axioms IPSG2A.terminalNorm
+#print axioms IPSG2A.wLevelSeq
+#print axioms IPSG2A.wLinkSeq
+#print axioms IPSG2A.wSlots
+#print axioms IPSG2A.wTower
+#print axioms IPSG2A.w_μmin_le_μ
+#print axioms IPSG2A.witness_dimension_step
+#print axioms IPSG2A.witness_limit_power_bound
+#print axioms IPSG2A.witness_schedule_bound
+#print axioms IPSG2A.witness_terminal_step
+#print axioms IPSG2B.Z
+#print axioms IPSG2B.closed_all
+#print axioms IPSG2B.compression
+#print axioms IPSG2B.compression_bound
+#print axioms IPSG2B.compression_exact
+#print axioms IPSG2B.exists_grade_extension
+#print axioms IPSG2B.exists_graded_limit
+#print axioms IPSG2B.grade_extension_norm
+#print axioms IPSG2B.grade_extension_order
+#print axioms IPSG2B.grade_extension_pow
+#print axioms IPSG2B.grade_extension_symmetry
+#print axioms IPSG2B.grade_up
+#print axioms IPSG2B.tau_tendsto
+#print axioms IPSG2C.budget_controls_terminal
+#print axioms IPSG2C.dimN
+#print axioms IPSG2C.dim_ge_three
+#print axioms IPSG2C.dim_positive
+#print axioms IPSG2C.dim_step
+#print axioms IPSG2C.dim_zero
+#print axioms IPSG2C.exists_graded_quasinilpotent
+#print axioms IPSG2C.exists_quantitative_graded
+#print axioms IPSG2C.first_terminal_bound
+#print axioms IPSG2C.integer_exponent_growth
+#print axioms IPSG2C.limit_geometric_bound
+#print axioms IPSG2C.slots_lower
+#print axioms IPSG2C.spectral_value_bound
+#print axioms IPSG2C.spectral_value_zero
+#print axioms IPSG2C.tau_le_terminal
+#print axioms IPSG2C.terminal_geometric_bound
+#print axioms IPSG2C.terminal_pos
+#print axioms IPSG2C.terminal_recurrence
+#print axioms IPSG2C.terminal_zero
+#print axioms IPSG2C.witness_spectral_radius_zero
+#print axioms IPSG3A1.cyclic_power_ne
+#print axioms IPSG3A1.eigen_power
+#print axioms IPSG3A1.exact_order_of_eigenvector
+#print axioms IPSG3A1.exists_graded_sectors
+#print axioms IPSG3A1.finite_sector_witness
+#print axioms IPSG3A1.first_level_large
+#print axioms IPSG3A1.sector
+#print axioms IPSG3A1.sector_closed
+#print axioms IPSG3A1.sector_power_invariant
+#print axioms IPSG3A1.sector_step
+#print axioms IPSG3A1.sector_witness
+#print axioms IPSG3A2.block_cyclic_independent
+#print axioms IPSG3A2.exists_orthogonal_infinite_sectors
+#print axioms IPSG3A2.geom_identity
+#print axioms IPSG3A2.geom_zero
+#print axioms IPSG3A2.index_le_dim
+#print axioms IPSG3A2.inv_phase_sum
+#print axioms IPSG3A2.not_finite_of_families
+#print axioms IPSG3A2.phase_ne_zero
+#print axioms IPSG3A2.phase_powers_distinct
+#print axioms IPSG3A2.raw
+#print axioms IPSG3A2.raw_eigen
+#print axioms IPSG3A2.raw_sum
+#print axioms IPSG3A2.sector_decomposition
+#print axioms IPSG3A2.sector_independent_family
+#print axioms IPSG3A2.sector_orthogonal
+#print axioms IPSG3B1.InvTrivial
+#print axioms IPSG3B1.exists_transitive_sectors
+#print axioms IPSG3B1.fourierMap
+#print axioms IPSG3B1.fourier_apply
+#print axioms IPSG3B1.fourier_on_eigen
+#print axioms IPSG3B1.fourier_on_shift
+#print axioms IPSG3B1.orbitTest
+#print axioms IPSG3B1.orbitTest_closed
+#print axioms IPSG3B1.orbitTest_invariant
+#print axioms IPSG3B1.sector_transitive
+#print axioms IPSG3B2A.bridge
+#print axioms IPSG3B2A.bridge_dense
+#print axioms IPSG3B2A.bridge_injective
+#print axioms IPSG3B2A.bridge_intertwines
+#print axioms IPSG3B2A.closure_invariant
+#print axioms IPSG3B2A.exists_quasiaffine_sectors
+#print axioms IPSG3B2A.operator_dense_range
+#print axioms IPSG3B2A.operator_injective
+#print axioms IPSG3B2A.operator_ne_zero
+#print axioms IPSG3B2A.pairwise_bridges
+#print axioms IPSG3B2A.phase_bridge
+#print axioms IPSG3B2A.power_injective
+#print axioms IPSG3B2A.power_maps_sector
+#print axioms IPSG3B2A.powers_commute_apply
+#print axioms IPSG3B2A.restriction
+#print axioms IPSG3B2A.restriction_decay
+#print axioms IPSG3B2A.restriction_injective
+#print axioms IPSG3B2A.restriction_pow
+#print axioms IPSG3B2A.restriction_pow_bound
+#print axioms IPSG3B2A.restriction_spectral_radius_zero
+#print axioms IPSG3B2A.spectral_radius_zero_of_decay
+#print axioms IPSG3B2B.exists_invariant_graphs
+#print axioms IPSG3B2B.graph
+#print axioms IPSG3B2B.graphMap
+#print axioms IPSG3B2B.graphMap_apply
+#print axioms IPSG3B2B.graph_closed
+#print axioms IPSG3B2B.graph_invariant
+#print axioms IPSG3B2B.graph_mem
+#print axioms IPSG3B2B.graph_ne_bot
+#print axioms IPSG3B2B.graph_ne_top
+#print axioms IPSG3B2B.graph_parameter_injective
+#print axioms IPSG3B2B.graph_recover
+#print axioms IPSG3B2B.graph_two_sectors
+#print axioms IPSG3B2B.sector_graphs
+#print axioms IPSG3B2B.sourceProj
+#print axioms IPSG3B2B.sourceProj_fix
+#print axioms IPSG3B2B.sourceProj_kill
+#print axioms IPSG3C1.DivisorData
+#print axioms IPSG3C1.coarseSpec
+#print axioms IPSG3C1.coarse_order
+#print axioms IPSG3C1.coarse_primitive
+#print axioms IPSG3C1.divisor_data
+#print axioms IPSG3C1.exists_divisor_hierarchy
+#print axioms IPSG3C1.factor_pos
+#print axioms IPSG3C1.fine_le_coarse
+#print axioms IPSG3C1.gcd_data
+#print axioms IPSG3C1.power_grade
+#print axioms IPSG3C1.power_norm
+#print axioms IPSG3C2A.circle_phase_separates
+#print axioms IPSG3C2A.eigenvalue_ne_zero
+#print axioms IPSG3C2A.joint_weight_tail_orthogonal
+#print axioms IPSG3C2A.no_circle_common_weight
+#print axioms IPSG3C2A.no_separating_joint_weight
+#print axioms IPSG3C2A.orthogonalTo
+#print axioms IPSG3C2A.orthogonalTo_closed
+#print axioms IPSG3C2A.tail_orbit_obstruction
+#print axioms IPSG3C2B.A1
+#print axioms IPSG3C2B.ambient_nonzero
+#print axioms IPSG3C2B.exists_common_weight
+#print axioms IPSG3C2B.exists_nonzero_coeff
+#print axioms IPSG3C2B.fourier_translate
+#print axioms IPSG3C2B.no_strong_circle_grading
+#print axioms IPSG3C2B.no_strong_circle_grading_of_nonzero
+#print axioms IPSG3C2B.orbitCoeff
+#print axioms IPSG3C2B.orbitCoeff_weight
+#print axioms IPSG3C2B.orbitIntegrand
+#print axioms IPSG3C2B.orbitIntegrand_integrable
+#print axioms IPSG3C2B.scalar_fourier_zero
+#print axioms IPSQ1.ell_X_pow
+#print axioms IPSQ1.exponent_bound
+#print axioms IPSQ1.limit_power_bound
+#print axioms IPSQ1.schedule_bound
+#print axioms IPSQ2.Lconst_power_lower
+#print axioms IPSQ2.annihilator_coeff_zero
+#print axioms IPSQ2.block_power_ne_zero
+#print axioms IPSQ2.coeffBound_power_lower
+#print axioms IPSQ2.terminal_budget
+#print axioms IPSQ3A.enlarged_terminal_norm_bound
+#print axioms IPSQ3A.lift_shift_commute
+#print axioms IPSQ3A.lift_terminal_diag_zero
+#print axioms IPSQ3A.pure_shift_power
+#print axioms IPSQ3A.slot_terminal_identity
+#print axioms IPSQ3A.slot_terminal_norm_bound
+#print axioms IPSQ3A.terminal_factor
+#print axioms IPSQ3A.terminal_transfer
+#print axioms IPSQ3B.exists_S_witnessed
+#print axioms IPSQ3B.exists_chain_witnessed
+#print axioms IPSQ3B.lift_sing
+#print axioms IPSQ3B.terminal_layer_transfer
+#print axioms IPSQ4A.lemma2_witnessed
+#print axioms IPSQ4B.exists_next_witnessed
+#print axioms IPSQ4B.exists_witness_tower
+#print axioms IPSQ4B.wTower
+#print axioms IPSQ4B.witness_dimension_step
+#print axioms IPSQ4B.witness_limit_power_bound
+#print axioms IPSQ4B.witness_schedule_bound
+#print axioms IPSQ4B.witness_terminal_step
+#print axioms IPSQ5.budget_controls_terminal
+#print axioms IPSQ5.dim_ge_three
+#print axioms IPSQ5.dim_positive
+#print axioms IPSQ5.dim_step
+#print axioms IPSQ5.dim_zero
+#print axioms IPSQ5.first_terminal_bound
+#print axioms IPSQ5.integer_exponent_growth
+#print axioms IPSQ5.limit_geometric_bound
+#print axioms IPSQ5.slots_lower
+#print axioms IPSQ5.spectral_value_bound
+#print axioms IPSQ5.spectral_value_zero
+#print axioms IPSQ5.tau_le_terminal
+#print axioms IPSQ5.terminal_geometric_bound
+#print axioms IPSQ5.terminal_pos
+#print axioms IPSQ5.terminal_recurrence
+#print axioms IPSQ5.terminal_zero
+#print axioms IPSQ5.witness_spectral_radius_zero
+#print axioms IPSQ6.exists_quantitative_quasinilpotent
+#print axioms IPSQ6.exists_quasinilpotent_no_invariant_subspace
+#print axioms IPSR1A.Op
+#print axioms IPSR1A.commutant_dense_range
+#print axioms IPSR1A.commutant_idempotent
+#print axioms IPSR1A.commutant_injective
+#print axioms IPSR1A.commutant_no_left_zero_divisor
+#print axioms IPSR1A.commute_apply
+#print axioms IPSR1A.generated
+#print axioms IPSR1A.generated_baseline
+#print axioms IPSR1A.generated_closed
+#print axioms IPSR1A.generated_commutative
+#print axioms IPSR1A.generated_commutes_generator
+#print axioms IPSR1A.generated_commutes_with
+#print axioms IPSR1A.generated_complete
+#print axioms IPSR1A.generated_mem
+#print axioms IPSR1A.generated_minimal
+#print axioms IPSR1A.generated_no_zero_divisors
+#print axioms IPSR1A.generated_nonzero
+#print axioms IPSR1A.generated_pow_mem
+#print axioms IPSR1A.generated_quasiaffinity
+#print axioms IPSR1A.generated_transitive
+#print axioms IPSR1B1.radius_eq_of_pow_norm_eq
+#print axioms IPSR1B1.radius_zero_mem_jacobson
+#print axioms IPSR1B1.radius_zero_mul_of_commute
+#print axioms IPSR1B1.small_power
+#print axioms IPSR1B2.generated_le_radicalImage
+#print axioms IPSR1B2.generated_no_idempotent
+#print axioms IPSR1B2.generator_mem_radicalImage
+#print axioms IPSR1B2.jacobson_closed
+#print axioms IPSR1B2.one_not_mem_generated
+#print axioms IPSR1B2.one_not_mem_radicalImage
+#print axioms IPSR1B2.radicalImage
+#print axioms IPSR1B2.radicalImage_closed
+#print axioms IPSR1B2.radicalImage_eq_generated
+#print axioms IPSR1B2.scalarPlus
+#print axioms IPSR1B2.scalarPlus_closed
+#print axioms IPSR1B2.unital_decomposition
+#print axioms IPSR2A.fixed
+#print axioms IPSR2A.fixed_closed
+#print axioms IPSR2A.fixed_le_radicalImage
+#print axioms IPSR2A.fixed_mem_iff
+#print axioms IPSR2A.fixed_nonzero
+#print axioms IPSR2A.fixed_power_mem
+#print axioms IPSR2A.fixed_sector_faithful
+#print axioms IPSR2A.fixed_sector_preserving
+#print axioms IPSR2A.fixed_sector_transitive
+#print axioms IPSR2A.generator_not_fixed
+#print axioms IPSR2A.power_algebra_le_fixed
+#print axioms IPSR2B1.conjugate
+#print axioms IPSR2B1.conjugate_generator
+#print axioms IPSR2B1.conjugate_mem_generated
+#print axioms IPSR2B1.conjugate_mul
+#print axioms IPSR2B1.grade_zero_eq_fixed
+#print axioms IPSR2B1.homogeneous
+#print axioms IPSR2B1.homogeneous_closed
+#print axioms IPSR2B1.homogeneous_inter_zero
+#print axioms IPSR2B1.homogeneous_mem
+#print axioms IPSR2B1.homogeneous_mul
+#print axioms IPSR2B1.homogeneous_mul_mod
+#print axioms IPSR2B1.homogeneous_nonzero
+#print axioms IPSR2B1.phase_mod
+#print axioms IPSR2B1.positive_power_homogeneous
+#print axioms IPSR2B2A.alpha
+#print axioms IPSR2B2A.alpha_periodic
+#print axioms IPSR2B2A.alpha_pow
+#print axioms IPSR2B2A.alpha_pow_eigen
+#print axioms IPSR2B2A.alpha_pow_mem
+#print axioms IPSR2B2A.homogeneous_decomposition
+#print axioms IPSR2B2A.homogeneous_eigen
+#print axioms IPSR2B2A.projection
+#print axioms IPSR2B2A.projectionLinear
+#print axioms IPSR2B2A.projectionLinear_apply
+#print axioms IPSR2B2A.projection_eigen
+#print axioms IPSR2B2A.projection_mem
+#print axioms IPSR2B2A.projection_on_eigen
+#print axioms IPSR2B2A.projection_recovers_component
+#print axioms IPSR2B2A.projection_sum
+#print axioms IPSR2B2A.raw
+#print axioms IPSR2B2A.raw_eigen
+#print axioms IPSR2B2A.raw_sum
+#print axioms IPSR2B2B.fixed_eq_generated_power
+#print axioms IPSR2B2B.generated_eq_powerClosure
+#print axioms IPSR2B2B.gradeSpan
+#print axioms IPSR2B2B.gradeSpanClosure_le_homogeneous
+#print axioms IPSR2B2B.gradeZeroClosure_le_powerAlgebra
+#print axioms IPSR2B2B.homogeneous_eq_gradeSpanClosure
+#print axioms IPSR2B2B.leftMul
+#print axioms IPSR2B2B.powerAlgebra
+#print axioms IPSR2B2B.powerSpan
+#print axioms IPSR2B2B.powerSpan_mul
+#print axioms IPSR2B2B.projection_continuous
+#print axioms IPSR2B2B.projection_mem_gradeSpanClosure
+#print axioms IPSR2B2B.projection_power
+#print axioms IPSR2B2B.rightMul
+#print axioms IPSR2C1.Combined
+#print axioms IPSR2C1.exists_combined
+#print axioms IPSR2C1.finite_inverse
+#print axioms IPSR2C2.alpha_pow_contract
+#print axioms IPSR2C2.decomposition_norm_bounds
+#print axioms IPSR2C2.exists_combined_every_order
+#print axioms IPSR2C2.exists_primitive_spec
+#print axioms IPSR2C2.inverse_isometric
+#print axioms IPSR2C2.power_isometric
+#print axioms IPSR2C2.projectionCLM
+#print axioms IPSR2C2.projection_contract
+#print axioms IPSR2C2.projection_norm_one
+#print axioms IPSR2C2.projection_sharp_generated
+#print axioms IPSV8Algebra.continuum_invariant_family
+#print axioms IPSV8Algebra.fixed_not_ideal_witness
+#print axioms IPSV8Collective.collective_norm_bound_iff
+#print axioms IPSV8Collective.orthogonal_sum_norm_sq
+#print axioms IPSV8Collective.sectorRestriction
+#print axioms IPSV8Collective.sectorRestriction_contract
+#print axioms IPSV8Square.exists_square_reducing_pair
+#print axioms IPSV8Square.squareSpec
+#print axioms IPSV8Square.squareSpec_primitive
+#print axioms IspMinimal.exists_multipliers_graded

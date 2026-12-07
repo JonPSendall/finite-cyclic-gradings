@@ -1,0 +1,29 @@
+[LOCAL_PATH_REDACTED] warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'IPSV8Algebra.fixed_not_ideal_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IPSV8Algebra.continuum_invariant_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+IPSV8Algebra.fixed_not_ideal_witness (c : GradeSpec) (T U V : Op) (h : Combined c T U V)
+  (hp : ∀ (k : ℕ), 0 < k → k < c.m → c.ω ^ k ≠ 1) :
+  T ∈ generated T ∧ T ^ c.m ∈ fixed T U ∧ T * T ^ c.m ∈ generated T ∧ T * T ^ c.m ∉ fixed T U
+IPSV8Algebra.continuum_invariant_family (c : GradeSpec) (T U V : Op) (h : Combined c T U V)
+  (hp : ∀ (k : ℕ), 0 < k → k < c.m → c.ω ^ k ≠ 1) :
+  ∃ G, Function.Injective G ∧ ∀ (a : ℂ), IsClosed ↑(G a) ∧ G a ≠ ⊥ ∧ G a ≠ ⊤ ∧ ∀ x ∈ G a, (T ^ c.m) x ∈ G a
+      214.27 real         5.66 user        32.92 sys
+          1629437952  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              390249  page reclaims
+             1567864  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               72047  voluntary context switches
+             1763841  involuntary context switches
+          6015416004  instructions retired
+          3458721103  cycles elapsed
+           141501360  peak memory footprint

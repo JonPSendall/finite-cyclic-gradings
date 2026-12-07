@@ -1,0 +1,8 @@
+{
+  "LeanSearchClient/LoogleSyntax.lean": [
+    "/-\nCopyright (c) 2024 Siddhartha Gadgil. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Siddhartha Gadgil\n-/"
+  ],
+  "LeanSearchClient/Syntax.lean": [
+    "/-\nCopyright (c) 2024 Siddhartha Gadgil. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Siddhartha Gadgil\n-/"
+  ]
+}

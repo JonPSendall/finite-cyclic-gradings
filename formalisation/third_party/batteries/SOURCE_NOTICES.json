@@ -1,0 +1,479 @@
+{
+  "Batteries/Classes/Cast.lean": [
+    "/-\nCopyright (c) 2014 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro, Gabriel Ebner\n-/"
+  ],
+  "Batteries/Classes/Order.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Classes/RatCast.lean": [
+    "/-\nCopyright (c) 2014 Robert Lewis. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Robert Lewis, Leonardo de Moura, Johannes Hölzl, Mario Carneiro, Gabriel Ebner\n-/"
+  ],
+  "Batteries/CodeAction/Attr.lean": [
+    "/-\nCopyright (c) 2023 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/CodeAction/Basic.lean": [
+    "/-\nCopyright (c) 2023 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/CodeAction/Deprecated.lean": [
+    "/-\nCopyright (c) 2023 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/CodeAction/Match.lean": [
+    "/-\nCopyright (c) 2026 Moritz Roos. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Moritz Roos\n-/"
+  ],
+  "Batteries/CodeAction/Misc.lean": [
+    "/-\nCopyright (c) 2023 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Control/AlternativeMonad.lean": [
+    "/-\nCopyright (c) 2025 Devon Tuma. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Devon Tuma\n-/"
+  ],
+  "Batteries/Control/ForInStep/Basic.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Control/ForInStep/Lemmas.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Control/LawfulMonadState.lean": [
+    "/-\nCopyright (c) 2025 Devon Tuma. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Devon Tuma, Quang Dao\n-/"
+  ],
+  "Batteries/Control/Lemmas.lean": [
+    "/-\nCopyright (c) 2023 François G. Dorais. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: François G. Dorais, Eric Wieser\n-/"
+  ],
+  "Batteries/Control/Nondet/Basic.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison\n-/"
+  ],
+  "Batteries/Control/OptionT.lean": [
+    "/-\nCopyright (c) 2017 Microsoft Corporation. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Sebastian Ullrich\n-/"
+  ],
+  "Batteries/Data/Array/Basic.lean": [
+    "/-\nCopyright (c) 2021 Floris van Doorn. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Arthur Paulino, Floris van Doorn, Jannis Limperg\n-/"
+  ],
+  "Batteries/Data/Array/Init/Lemmas.lean": [
+    "/-\nCopyright (c) 2024 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\n\nAuthors: Kim Morrison\n-/"
+  ],
+  "Batteries/Data/Array/Lemmas.lean": [
+    "/-\nCopyright (c) 2021 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\n\nAuthors: Mario Carneiro, Gabriel Ebner\n-/"
+  ],
+  "Batteries/Data/Array/Match.lean": [
+    "/-\nCopyright (c) 2023 F. G. Dorais. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: F. G. Dorais\n-/"
+  ],
+  "Batteries/Data/Array/Merge.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Batteries/Data/Array/Pairwise.lean": [
+    "/-\nCopyright (c) 2024 François G. Dorais. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: François G. Dorais\n-/"
+  ],
+  "Batteries/Data/Array/Scan.lean": [
+    "/-\nCopyright (c) 2026 Chad Sharp. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Chad Sharp\n-/"
+  ],
+  "Batteries/Data/AssocList/Basic.lean": [
+    "/-\nCopyright (c) 2019 Microsoft Corporation. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Leonardo de Moura, Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/AssocList/Lemmas.lean": [
+    "/-\nCopyright (c) 2019 Microsoft Corporation. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Leonardo de Moura, Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/BinaryHeap/Basic.lean": [
+    "/-\nCopyright (c) 2021 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro, François G. Dorais\n-/"
+  ],
+  "Batteries/Data/BinomialHeap/Basic.lean": [
+    "/-\nCopyright (c) 2019 Microsoft Corporation. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Leonardo de Moura, Jannis Limperg, Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/BinomialHeap/Lemmas.lean": [
+    "/-\nCopyright (c) 2023 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/BitVec/Basic.lean": [
+    "/-\nCopyright (c) 2024 François G. Dorais. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: François G. Dorais\n-/"
+  ],
+  "Batteries/Data/BitVec/Lemmas.lean": [
+    "/-\nCopyright (c) 2024 François G. Dorais. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: François G. Dorais\n-/"
+  ],
+  "Batteries/Data/Bool.lean": [
+    "/-\nCopyright (c) 2026 Chad Sharp. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Chad Sharp\n-/"
+  ],
+  "Batteries/Data/ByteArray.lean": [
+    "/-\nCopyright (c) 2023 François G. Dorais. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: François G. Dorais\n-/"
+  ],
+  "Batteries/Data/ByteSlice.lean": [
+    "/-\nCopyright (c) 2021 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro, François G. Dorais\n-/"
+  ],
+  "Batteries/Data/Char/AsciiCasing.lean": [
+    "/-\nCopyright (c) 2025 François G. Dorais. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: François G. Dorais\n-/"
+  ],
+  "Batteries/Data/Char/Basic.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg, François G. Dorais\n-/"
+  ],
+  "Batteries/Data/DList/Basic.lean": [
+    "/-\nCopyright (c) 2018 Microsoft Corporation. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Leonardo de Moura\n-/"
+  ],
+  "Batteries/Data/DList/Lemmas.lean": [
+    "/-\nCopyright (c) 2017 Microsoft Corporation. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Leonardo de Moura\n-/"
+  ],
+  "Batteries/Data/Fin/Basic.lean": [
+    "/-\nCopyright (c) 2017 Robert Y. Lewis. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Robert Y. Lewis, Keeley Hoek, Mario Carneiro, François G. Dorais, Quang Dao\n-/"
+  ],
+  "Batteries/Data/Fin/Coding.lean": [
+    "/-\nCopyright (c) 2024 François G. Dorais. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: François G. Dorais\n-/"
+  ],
+  "Batteries/Data/Fin/Fold.lean": [
+    "/-\nCopyright (c) 2024 François G. Dorais. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: François G. Dorais, Quang Dao\n-/"
+  ],
+  "Batteries/Data/Fin/Lemmas.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/Fin/OfBits.lean": [
+    "/-\nCopyright (c) 2025 François G. Dorais. All rights reserved.\nReleased under Apache 2. license as described in the file LICENSE.\nAuthors: François G. Dorais\n-/"
+  ],
+  "Batteries/Data/Float/Basic.lean": [
+    "/-\n Copyright (c) 2023 Mario Carneiro. All rights reserved.\n Released under Apache 2.0 license as described in the file LICENSE.\n Authors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/Float/Lemmas.lean": [
+    "/-\nCopyright (c) 2026 Robin Arnez. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Robin Arnez\n-/"
+  ],
+  "Batteries/Data/Float/Rat.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/FloatArray.lean": [
+    "/-\nCopyright (c) 2024 François G. Dorais. All rights reserved.\nReleased under Apache 2. license as described in the file LICENSE.\nAuthors: François G. Dorais\n-/"
+  ],
+  "Batteries/Data/HashMap/Basic.lean": [
+    "/-\nCopyright (c) 2018 Microsoft Corporation. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Leonardo de Moura, Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/Int.lean": [
+    "/-\nCopyright (c) 2025 François G. Dorais. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: François G. Dorais\n-/"
+  ],
+  "Batteries/Data/List/ArrayMap.lean": [
+    "/-\nCopyright (c) 2024 Michael Rothgang. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Michael Rothgang\n-/"
+  ],
+  "Batteries/Data/List/Basic.lean": [
+    "/-\nCopyright (c) 2016 Microsoft Corporation. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Leonardo de Moura\n-/"
+  ],
+  "Batteries/Data/List/Count.lean": [
+    "/-\nCopyright (c) 2014 Parikshit Khanna. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Parikshit Khanna, Jeremy Avigad, Leonardo de Moura, Floris van Doorn, Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/List/Init/Lemmas.lean": [
+    "/-\nCopyright (c) 2024 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\n\nAuthors: Kim Morrison\n-/"
+  ],
+  "Batteries/Data/List/Interleave.lean": [
+    "/-\nCopyright (c) 2026 Yaël Dillies. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Yaël Dillies\n-/"
+  ],
+  "Batteries/Data/List/Lemmas.lean": [
+    "/-\nCopyright (c) 2014 Parikshit Khanna. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Parikshit Khanna, Jeremy Avigad, Leonardo de Moura, Floris van Doorn, Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/List/Matcher.lean": [
+    "/-\nCopyright (c) 2024 François G. Dorais. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: François G. Dorais\n-/"
+  ],
+  "Batteries/Data/List/Pairwise.lean": [
+    "/-\nCopyright (c) 2018 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro, James Gallicchio\n-/"
+  ],
+  "Batteries/Data/List/Perm.lean": [
+    "/-\nCopyright (c) 2015 Microsoft Corporation. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Leonardo de Moura, Jeremy Avigad, Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/List/Scan.lean": [
+    "/-\nCopyright (c) 2014 Parikshit Khanna. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Parikshit Khanna, Jeremy Avigad, Leonardo de Moura, Floris van Doorn, Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/MLList/Basic.lean": [
+    "/-\nCopyright (c) 2018 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro, Keeley Hoek, Simon Hudon, Kim Morrison\n-/"
+  ],
+  "Batteries/Data/MLList/Heartbeats.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison\n-/"
+  ],
+  "Batteries/Data/MLList/IO.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison\n-/"
+  ],
+  "Batteries/Data/NameSet.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison\n-/"
+  ],
+  "Batteries/Data/Nat/Basic.lean": [
+    "/-\nCopyright (c) 2016 Microsoft Corporation. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Leonardo de Moura, Jeremy Avigad, Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/Nat/Bisect.lean": [
+    "/-\nCopyright (c) 2024 François G. Dorais. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: François G. Dorais\n-/"
+  ],
+  "Batteries/Data/Nat/Bitwise/Lemmas.lean": [
+    "/-\nCopyright (c) 2025 François G. Dorais. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: François G. Dorais\n-/"
+  ],
+  "Batteries/Data/Nat/Lemmas.lean": [
+    "/-\nCopyright (c) 2016 Microsoft Corporation. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Leonardo de Moura, Jeremy Avigad, Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/PairingHeap.lean": [
+    "/-\nCopyright (c) 2022 Yuyang Zhao. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Yuyang Zhao\n-/"
+  ],
+  "Batteries/Data/Random/MersenneTwister.lean": [
+    "/-\nCopyright (c) 2024 François G. Dorais. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: François G. Dorais\n-/"
+  ],
+  "Batteries/Data/Range/Lemmas.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/RunningStats.lean": [
+    "/-\nCopyright (c) 2025 François G. Dorais. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: François G. Dorais\n-/"
+  ],
+  "Batteries/Data/Stream.lean": [
+    "/-\nCopyright (c) 2024 François G. Dorais. All rights reserved.\nReleased under Apache 2. license as described in the file LICENSE.\nAuthors: François G. Dorais\n-/"
+  ],
+  "Batteries/Data/String/AsciiCasing.lean": [
+    "/-\nCopyright (c) 2025 Christopher Bailey. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Christopher Bailey, F. G. Dorais\n-/"
+  ],
+  "Batteries/Data/String/Basic.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg, James Gallicchio, F. G. Dorais\n-/"
+  ],
+  "Batteries/Data/String/Legacy.lean": [
+    "/-\nCopyright (c) 2016 Microsoft Corporation. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthor: Leonardo de Moura, Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/String/Lemmas.lean": [
+    "/-\nCopyright (c) 2023 Bulhwi Cha. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Bulhwi Cha, Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/String/Matcher.lean": [
+    "/-\nCopyright (c) 2023 F. G. Dorais. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: F. G. Dorais\n-/"
+  ],
+  "Batteries/Data/UInt.lean": [
+    "/-\nCopyright (c) 2023 François G. Dorais. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: François G. Dorais, Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/UnionFind/Basic.lean": [
+    "/-\nCopyright (c) 2021 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/UnionFind/Lemmas.lean": [
+    "/-\nCopyright (c) 2021 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Data/Vector/Basic.lean": [
+    "/-\nCopyright (c) 2024 Shreyas Srinivas. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Shreyas Srinivas, François G. Dorais, Chad Sharp\n-/"
+  ],
+  "Batteries/Data/Vector/Lemmas.lean": [
+    "/-\nCopyright (c) 2024 Shreyas Srinivas. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Shreyas Srinivas, François G. Dorais, Eric Wieser, Chad Sharp\n-/"
+  ],
+  "Batteries/Lean/AttributeExtra.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Lean/EStateM.lean": [
+    "/-\nCopyright (c) 2024 Lean FRO, LLC. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison\n-/"
+  ],
+  "Batteries/Lean/Except.lean": [
+    "/-\nCopyright (c) 2023 Lean FRO, LLC. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison\n-/"
+  ],
+  "Batteries/Lean/Expr.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Lean/HashMap.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Batteries/Lean/HashSet.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Batteries/Lean/IO/Process.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison\n-/"
+  ],
+  "Batteries/Lean/Json.lean": [
+    "/-\n Copyright (c) 2022 E.W.Ayers. All rights reserved.\n Released under Apache 2.0 license as described in the file LICENSE.\n Authors: E.W.Ayers, Mario Carneiro\n-/"
+  ],
+  "Batteries/Lean/LawfulMonad.lean": [
+    "/-\nCopyright (c) 2024 Lean FRO, LLC. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison\n-/"
+  ],
+  "Batteries/Lean/LawfulMonadLift.lean": [
+    "/-\nCopyright (c) 2025 Quang Dao. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Quang Dao\n-/"
+  ],
+  "Batteries/Lean/Meta/Basic.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro, Jannis Limperg\n-/"
+  ],
+  "Batteries/Lean/Meta/DiscrTree.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg, Kim Morrison\n-/"
+  ],
+  "Batteries/Lean/Meta/Expr.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Batteries/Lean/Meta/Inaccessible.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Batteries/Lean/Meta/InstantiateMVars.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Batteries/Lean/Meta/SavedState.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Batteries/Lean/Meta/Simp.lean": [
+    "/-\nCopyright (c) 2022 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison, Gabriel Ebner, Floris van Doorn\n-/"
+  ],
+  "Batteries/Lean/Meta/UnusedNames.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Batteries/Lean/MonadBacktrack.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Batteries/Lean/NameMapAttribute.lean": [
+    "/-\nCopyright (c) 2022 E.W.Ayers. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: E.W.Ayers\n-/"
+  ],
+  "Batteries/Lean/PersistentHashMap.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Batteries/Lean/PersistentHashSet.lean": [
+    "/-\nCopyright (c) 2022 Jannis Limperg. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jannis Limperg\n-/"
+  ],
+  "Batteries/Lean/Position.lean": [
+    "/-\nCopyright (c) 2023 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro, Thomas R. Murrills\n-/"
+  ],
+  "Batteries/Lean/Syntax.lean": [
+    "/-\nCopyright (c) 2022 Microsoft Corporation. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Gabriel Ebner\n-/"
+  ],
+  "Batteries/Lean/System/IO.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison\n-/"
+  ],
+  "Batteries/Lean/TagAttribute.lean": [
+    "/-\nCopyright (c) 2022 Gabriel Ebner. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Gabriel Ebner\n-/"
+  ],
+  "Batteries/Lean/Util/EnvSearch.lean": [
+    "/-\nCopyright (c) 2021 Shing Tak Lam. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Shing Tak Lam, Daniel Selsam, Mario Carneiro\n-/"
+  ],
+  "Batteries/Linter/UnnecessarySeqFocus.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Linter/UnreachableTactic.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Logic.lean": [
+    "/-\nCopyright (c) 2014 Microsoft Corporation. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Leonardo de Moura, Jeremy Avigad, Floris van Doorn, Mario Carneiro\n-/"
+  ],
+  "Batteries/Recycling/MonadSatisfying/Array.lean": [
+    "/-\nCopyright (c) 2021 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\n\nAuthors: Mario Carneiro, Gabriel Ebner\n-/"
+  ],
+  "Batteries/Recycling/MonadSatisfying/Basic.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro, Kim Morrison\n-/"
+  ],
+  "Batteries/Recycling/MonadSatisfying/Lean.lean": [
+    "/-\nCopyright (c) 2024 Lean FRO, LLC. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison\n-/"
+  ],
+  "Batteries/Recycling/MonadSatisfying/List.lean": [
+    "/-\nCopyright (c) 2024 Lean FRO, LLC. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison\n-/"
+  ],
+  "Batteries/Recycling/MonadSatisfying/Vector.lean": [
+    "/-\nCopyright (c) 2025 Lean FRO, LLC. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison\n-/"
+  ],
+  "Batteries/Recycling/RBTree/Alter.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Recycling/RBTree/Basic.lean": [
+    "/-\nCopyright (c) 2017 Microsoft Corporation. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Leonardo de Moura, Mario Carneiro\n-/"
+  ],
+  "Batteries/Recycling/RBTree/Depth.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Recycling/RBTree/Lemmas.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Recycling/RBTree/WF.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Tactic/Alias.lean": [
+    "/-\nCopyright (c) 2017 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro, David Renshaw, François G. Dorais\n-/"
+  ],
+  "Batteries/Tactic/Case.lean": [
+    "/-\nCopyright (c) 2023 Kyle Miller. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kyle Miller\n-/"
+  ],
+  "Batteries/Tactic/Congr.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro, Miyahara Kō\n-/"
+  ],
+  "Batteries/Tactic/Exact.lean": [
+    "/-\nCopyright (c) 2023 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Tactic/GeneralizeProofs.lean": [
+    "/-\nCopyright (c) 2022 Alex J. Best. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Alex J. Best, Kyle Miller\n-/"
+  ],
+  "Batteries/Tactic/HelpCmd.lean": [
+    "/-\nCopyright (c) 2024 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro, Edward van de Meent\n-/"
+  ],
+  "Batteries/Tactic/Init.lean": [
+    "/-\nCopyright (c) 2021 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Tactic/Instances.lean": [
+    "/-\nCopyright (c) 2023 Kyle Miller. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kyle Miller\n-/"
+  ],
+  "Batteries/Tactic/Lemma.lean": [
+    "/-\nCopyright (c) 2024 Johan Commelin. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Johan Commelin, Damiano Testa\n-/"
+  ],
+  "Batteries/Tactic/Lint/Basic.lean": [
+    "/-\nCopyright (c) 2020 Floris van Doorn. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Floris van Doorn, Robert Y. Lewis, Gabriel Ebner\n-/"
+  ],
+  "Batteries/Tactic/Lint/Frontend.lean": [
+    "/-\nCopyright (c) 2020 Floris van Doorn. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Floris van Doorn, Robert Y. Lewis, Gabriel Ebner\n-/"
+  ],
+  "Batteries/Tactic/Lint/Misc.lean": [
+    "/-\nCopyright (c) 2020 Floris van Doorn. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Floris van Doorn, Robert Y. Lewis, Arthur Paulino, Gabriel Ebner\n-/"
+  ],
+  "Batteries/Tactic/Lint/Simp.lean": [
+    "/-\nCopyright (c) 2020 Gabriel Ebner. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Gabriel Ebner\n-/"
+  ],
+  "Batteries/Tactic/Lint/TypeClass.lean": [
+    "/-\nCopyright (c) 2022 Microsoft Corporation. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Gabriel Ebner\n-/"
+  ],
+  "Batteries/Tactic/NoMatch.lean": [
+    "/-\nCopyright (c) 2021 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Tactic/OpenPrivate.lean": [
+    "/-\nCopyright (c) 2021 Microsoft Corporation. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Tactic/PermuteGoals.lean": [
+    "/-\nCopyright (c) 2022 Arthur Paulino. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Arthur Paulino, Mario Carneiro\n-/"
+  ],
+  "Batteries/Tactic/PrintDependents.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Tactic/PrintOpaques.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Tactic/PrintPrefix.lean": [
+    "/-\nCopyright (c) 2021 Shing Tak Lam. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Shing Tak Lam, Daniel Selsam, Mario Carneiro\n-/"
+  ],
+  "Batteries/Tactic/SeqFocus.lean": [
+    "/-\nCopyright (c) 2022 Jeremy Avigad. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jeremy Avigad\n-/"
+  ],
+  "Batteries/Tactic/ShowUnused.lean": [
+    "/-\nCopyright (c) 2024 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Tactic/SqueezeScope.lean": [
+    "/-\nCopyright (c) 2022 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Tactic/Trans.lean": [
+    "/-\nCopyright (c) 2022 Siddhartha Gadgil. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Siddhartha Gadgil, Mario Carneiro\n-/"
+  ],
+  "Batteries/Tactic/Unreachable.lean": [
+    "/-\nCopyright (c) 2021 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Util/Cache.lean": [
+    "/-\nCopyright (c) 2021 Gabriel Ebner. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Gabriel Ebner\n-/"
+  ],
+  "Batteries/Util/ExtendedBinder.lean": [
+    "/-\nCopyright (c) 2021 Microsoft Corporation. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Gabriel Ebner\n-/"
+  ],
+  "Batteries/Util/LibraryNote.lean": [
+    "/-\nCopyright (c) 2022 Gabriel Ebner. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Gabriel Ebner\n-/"
+  ],
+  "Batteries/Util/Panic.lean": [
+    "/-\nCopyright (c) 2024 François G. Dorais. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: François G. Dorais\n-/"
+  ],
+  "Batteries/Util/Pickle.lean": [
+    "/-\nCopyright (c) 2023 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro\n-/"
+  ],
+  "Batteries/Util/ProofWanted.lean": [
+    "/-\nCopyright (c) 2023 Lean FRO, LLC. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: David Thrane Christiansen, Kim Morrison\n-/"
+  ],
+  "BatteriesTest/Internal/DummyLabelAttr.lean": [
+    "/-\nCopyright (c) 2023 Lean FRO, LLC. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison\n-/"
+  ],
+  "BatteriesTest/conv_equals.lean": [
+    "/-\nCopyright (c) 2023 Joachim Breitner. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Joachim Breitner\n-/"
+  ],
+  "BatteriesTest/lint_simpNF_respectTransparency.lean": [
+    "/-\nCopyright (c) 2025 Lean FRO, LLC. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison\n-/"
+  ],
+  "BatteriesTest/show_term.lean": [
+    "/-\nCopyright (c) 2021 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison\n-/"
+  ],
+  "BatteriesTest/simpa.lean": [
+    "/-\nCopyright (c) 2022 Arthur Paulino. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Arthur Paulino, Gabriel Ebner\n-/"
+  ],
+  "BatteriesTest/solve_by_elim.lean": [
+    "/-\nCopyright (c) 2021 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison\n-/"
+  ],
+  "BatteriesTest/tryThis.lean": [
+    "/-\nCopyright (c) 2023 Thomas Murrills. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Thomas Murrills\n-/"
+  ],
+  "scripts/check_imports.lean": [
+    "/-\nCopyright (c) 2024 Joe Hendrix. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Joe Hendrix\n-/"
+  ]
+}

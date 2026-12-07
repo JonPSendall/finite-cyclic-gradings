@@ -1,0 +1,44 @@
+{
+  "stage": "V8.3b",
+  "completed_utc": "2026-12-07T03:30:22.654200+00:00",
+  "previous_execution": "V8.3a FAIL retained",
+  "lean_exit_code": 0,
+  "baseline_objects_unchanged": true,
+  "earlier_V8_extensions_unchanged": true,
+  "theorem_statements_unchanged": true,
+  "expected_declarations": [
+    "IPSV8Collective.collective_norm_bound_iff",
+    "IPSV8Collective.orthogonal_sum_norm_sq",
+    "IPSV8Collective.sectorRestriction",
+    "IPSV8Collective.sectorRestriction_contract"
+  ],
+  "audited_declarations": {
+    "IPSV8Collective.orthogonal_sum_norm_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IPSV8Collective.sectorRestriction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IPSV8Collective.sectorRestriction_contract": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IPSV8Collective.collective_norm_bound_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "duplicate_audit_records": [],
+  "unexpected_axioms": [],
+  "new_object_present": true,
+  "source_sha256": "fb829521a63fef0217762b83af7c65816f79146146ede8b5a1288f5e269b2032",
+  "object_sha256": "a02964419ec6c6e49a078d6cecf00bd2413362654b065f041a72e4e65ffabcdd",
+  "independent_kernel_acceptance": "PENDING",
+  "acceptance": "PASS"
+}

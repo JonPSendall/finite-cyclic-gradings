@@ -1,0 +1,95 @@
+{
+  "ImportGraph/Export/DotFile.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison, Jon Eugster\n-/"
+  ],
+  "ImportGraph/Export/Gexf.lean": [
+    "/-\nCopyright (c) 2024 Jon Eugster. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jon Eugster\n-/"
+  ],
+  "ImportGraph/Graph/Filter.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison, Paul Lezeau\n-/"
+  ],
+  "ImportGraph/Graph/TransitiveClosure.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison, Paul Lezeau\n-/"
+  ],
+  "ImportGraph/Imports/FromSource.lean": [
+    "/-\nCopyright (c) 2025 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison, Thomas R. Murrills\n-/"
+  ],
+  "ImportGraph/Imports/ImportGraph.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison, Paul Lezeau\n-/"
+  ],
+  "ImportGraph/Imports/Pretty.lean": [
+    "/-\nCopyright (c) 2026 Thomas R. Murrills. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Thomas R. Murrills\n-/",
+    "Copyright ..."
+  ],
+  "ImportGraph/Imports/Redundant.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison, Paul Lezeau\n-/"
+  ],
+  "ImportGraph/Imports/RequiredModules.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison\n-/"
+  ],
+  "ImportGraph/Imports/Unused.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison, Paul Lezeau\n-/"
+  ],
+  "ImportGraph/Lean/Environment.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison\n-/"
+  ],
+  "ImportGraph/Lean/Name.lean": [
+    "/-\nCopyright (c) 2023 Jon Eugster. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jon Eugster\n-/"
+  ],
+  "ImportGraph/Lean/Syntax.lean": [
+    "/-\nCopyright (c) 2026 Thomas R. Murrills. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Thomas R. Murrills\n-/"
+  ],
+  "ImportGraph/Lean/WithImportModules.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison, Paul Lezeau\n-/"
+  ],
+  "ImportGraph/Shake/Algebra.lean": [
+    "/-\nCopyright (c) 2026 Thomas R. Murrills. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Thomas R. Murrills\n-/"
+  ],
+  "ImportGraph/Shake/Basic.lean": [
+    "/-\nCopyright (c) 2026 Thomas R. Murrills. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Thomas R. Murrills\n-/"
+  ],
+  "ImportGraph/Shake/Core.lean": [
+    "/-\nCopyright (c) 2023 Mario Carneiro. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Mario Carneiro, Sebastian Ullrich\n\nThis file was copied from `Lake.CLI.Shake` and modified.\nModifications copyright (c) 2026 Thomas R. Murrills. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors of modifications: Thomas R. Murrills\n-/"
+  ],
+  "ImportGraph/Shake/DeclNeeds.lean": [
+    "/-\nCopyright (c) 2026 Thomas R. Murrills. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Thomas R. Murrills\n-/",
+    "Copyright (c) 2023 Mario Carneiro. All rights reserved.",
+    "Authors: Mario Carneiro, Sebastian Ullrich"
+  ],
+  "ImportGraph/Shake/EnvExtension.lean": [
+    "/-\nCopyright (c) 2026 Thomas Murrills. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Thomas Murrills\n-/"
+  ],
+  "ImportGraph/Tools.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison, Paul Lezeau\n-/"
+  ],
+  "ImportGraph/Tools/FindHome.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison, Paul Lezeau\n-/"
+  ],
+  "ImportGraph/Tools/ImportDiff.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison, Paul Lezeau\n-/"
+  ],
+  "ImportGraph/Tools/MinImports.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison, Paul Lezeau\n-/"
+  ],
+  "ImportGraph/Tools/RedundantImports.lean": [
+    "/-\nCopyright (c) 2023 Kim Morrison. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison, Paul Lezeau\n-/"
+  ],
+  "ImportGraph/Util/CurrentModule.lean": [
+    "/-\nCopyright (c) 2023 Jon Eugster. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jon Eugster\n-/"
+  ],
+  "ImportGraph/Util/FindSorry.lean": [
+    "/-\nCopyright (c) 2026 Jon Eugster. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Jon Eugster\n-/"
+  ],
+  "ImportGraph/Widget/Collapsible.lean": [
+    "/-\nCopyright (c) 2026 Thomas R. Murrills. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Thomas R. Murrills\n-/"
+  ],
+  "ImportGraph/Widget/Copy.lean": [
+    "/-\nCopyright (c) 2026 Thomas R. Murrills. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Thomas R. Murrills\n-/"
+  ],
+  "ImportGraph/Widget/GoToModule.lean": [
+    "/-\nCopyright (c) 2026 Thomas R. Murrills. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Kim Morrison, Paul Lezeau, Thomas R. Murrills\n-/"
+  ],
+  "ImportGraphTest/Shake/Algebra.lean": [
+    "/-\nCopyright (c) 2026 Thomas R. Murrills. All rights reserved.\nReleased under Apache 2.0 license as described in the file LICENSE.\nAuthors: Thomas R. Murrills\n-/"
+  ]
+}
